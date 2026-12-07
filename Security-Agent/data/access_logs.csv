@@ -1,0 +1,1001 @@
+timestamp,building_id,person_id,person_type,access_point,direction,access_status,reason,authentication_method
+2026-10-01 00:06:00,B002,P1193,Employee,Server Room,Exit,Denied,Expired Visitor Pass,Visitor Pass
+2026-10-01 00:37:00,B001,P1078,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-01 05:16:00,B001,P1034,Visitor,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-01 05:44:00,B002,P1186,Employee,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-01 06:09:00,B003,P1082,Visitor,Lab Entrance,Entry,Granted,Authorized Access,RFID
+2026-10-01 06:56:00,B001,P1197,Employee,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-01 07:05:00,B002,P1195,Employee,Lab Entrance,Exit,Granted,Authorized Access,RFID
+2026-10-01 07:10:00,B001,P1176,Visitor,Office Gate,Exit,Granted,Authorized Access,RFID
+2026-10-01 10:09:00,B003,P1159,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-01 10:19:00,B002,P1144,Employee,Main Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-01 10:33:00,B002,P1068,Employee,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-01 11:46:00,B003,P1107,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-01 12:32:00,B002,P1040,Employee,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-01 14:56:00,B001,P1165,Visitor,Main Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-01 15:27:00,B001,P1032,Employee,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-01 16:23:00,B001,P1157,Visitor,Lab Entrance,Entry,Denied,Expired Visitor Pass,RFID
+2026-10-01 17:23:00,B001,P1006,Visitor,Server Room,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-01 18:16:00,B002,P1172,Visitor,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-01 21:46:00,B002,P1045,Visitor,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-01 21:54:00,B001,P1057,Employee,Lab Entrance,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-01 23:46:00,B001,P1088,Visitor,Server Room,Entry,Denied,Expired Visitor Pass,Visitor Pass
+2026-10-02 03:12:00,B003,P1177,Employee,Lab Entrance,Entry,Denied,Expired Visitor Pass,Biometric
+2026-10-02 03:20:00,B001,P1179,Visitor,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-02 04:21:00,B002,P1027,Visitor,Main Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-02 06:48:00,B003,P1126,Visitor,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-02 07:37:00,B001,P1037,Employee,Server Room,Exit,Granted,Authorized Access,Biometric
+2026-10-02 08:00:00,B002,P1040,Visitor,Main Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-02 08:12:00,B002,P1163,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-02 09:39:00,B003,P1139,Visitor,Office Gate,Entry,Granted,Authorized Access,RFID
+2026-10-02 10:02:00,B003,P1047,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-02 10:36:00,B002,P1163,Employee,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-02 11:39:00,B003,P1018,Employee,Server Room,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-02 13:55:00,B002,P1049,Employee,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-02 15:41:00,B001,P1154,Visitor,Lab Entrance,Exit,Denied,Access Restricted,RFID
+2026-10-02 16:48:00,B003,P1169,Visitor,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-02 17:14:00,B003,P1014,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-02 17:47:00,B002,P1111,Employee,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-02 18:45:00,B002,P1072,Employee,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-02 19:07:00,B003,P1048,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-02 19:56:00,B003,P1149,Employee,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-02 20:23:00,B003,P1065,Visitor,Server Room,Exit,Granted,Authorized Access,RFID
+2026-10-02 20:48:00,B003,P1166,Employee,Parking Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-02 20:48:00,B003,P1128,Visitor,Parking Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-02 22:45:00,B001,P1137,Visitor,Main Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-02 23:57:00,B002,P1021,Employee,Parking Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-03 01:39:00,B003,P1127,Visitor,Office Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-03 01:47:00,B001,P1106,Employee,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-03 04:12:00,B001,P1190,Visitor,Server Room,Exit,Granted,Authorized Access,Biometric
+2026-10-03 04:52:00,B003,P1040,Employee,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-03 05:34:00,B001,P1158,Visitor,Server Room,Exit,Granted,Authorized Access,RFID
+2026-10-03 06:22:00,B002,P1043,Visitor,Parking Gate,Exit,Denied,Expired Visitor Pass,RFID
+2026-10-03 07:14:00,B001,P1141,Visitor,Office Gate,Entry,Granted,Authorized Access,RFID
+2026-10-03 08:02:00,B002,P1030,Visitor,Server Room,Exit,Granted,Authorized Access,Biometric
+2026-10-03 08:17:00,B003,P1194,Visitor,Lab Entrance,Entry,Granted,Authorized Access,RFID
+2026-10-03 08:51:00,B003,P1120,Employee,Lab Entrance,Entry,Granted,Authorized Access,RFID
+2026-10-03 10:37:00,B001,P1076,Employee,Lab Entrance,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-03 11:10:00,B002,P1048,Employee,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-03 11:24:00,B001,P1050,Visitor,Parking Gate,Exit,Denied,Invalid Credential,Visitor Pass
+2026-10-03 11:43:00,B003,P1179,Employee,Server Room,Exit,Granted,Authorized Access,Biometric
+2026-10-03 11:50:00,B002,P1074,Employee,Office Gate,Entry,Granted,Authorized Access,RFID
+2026-10-03 12:06:00,B003,P1021,Employee,Parking Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-03 12:06:00,B001,P1002,Visitor,Office Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-03 12:17:00,B003,P1194,Employee,Server Room,Exit,Granted,Authorized Access,RFID
+2026-10-03 14:56:00,B002,P1070,Employee,Main Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-03 14:56:00,B003,P1052,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-03 16:03:00,B002,P1046,Employee,Main Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-03 18:18:00,B003,P1014,Visitor,Parking Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-03 18:26:00,B002,P1113,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-03 21:38:00,B002,P1196,Employee,Main Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-03 23:40:00,B001,P1073,Employee,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-04 00:21:00,B001,P1051,Visitor,Main Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-04 01:22:00,B003,P1165,Visitor,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-04 02:02:00,B001,P1187,Visitor,Server Room,Entry,Granted,Authorized Access,RFID
+2026-10-04 02:35:00,B003,P1090,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-04 03:19:00,B002,P1092,Visitor,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-04 04:00:00,B001,P1087,Employee,Main Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-04 05:24:00,B003,P1163,Employee,Office Gate,Exit,Granted,Authorized Access,RFID
+2026-10-04 05:59:00,B003,P1069,Employee,Parking Gate,Entry,Granted,Authorized Access,RFID
+2026-10-04 07:13:00,B003,P1034,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-04 07:32:00,B003,P1126,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-04 07:42:00,B002,P1087,Employee,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-04 07:43:00,B001,P1015,Employee,Parking Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-04 08:16:00,B003,P1159,Employee,Server Room,Entry,Granted,Authorized Access,RFID
+2026-10-04 08:18:00,B002,P1156,Visitor,Parking Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-04 08:47:00,B002,P1177,Visitor,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-04 09:59:00,B002,P1074,Employee,Main Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-04 10:16:00,B002,P1102,Employee,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-04 10:42:00,B002,P1018,Visitor,Server Room,Exit,Granted,Authorized Access,Biometric
+2026-10-04 11:02:00,B002,P1068,Employee,Lab Entrance,Exit,Granted,Authorized Access,RFID
+2026-10-04 11:25:00,B003,P1165,Employee,Parking Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-04 11:31:00,B003,P1196,Employee,Main Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-04 12:02:00,B002,P1038,Employee,Office Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-04 13:04:00,B003,P1113,Visitor,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-04 13:43:00,B001,P1080,Visitor,Parking Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-04 13:51:00,B001,P1010,Visitor,Main Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-04 17:29:00,B002,P1169,Visitor,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-04 17:32:00,B003,P1183,Visitor,Parking Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-04 17:56:00,B003,P1161,Employee,Office Gate,Entry,Denied,Access Restricted,Visitor Pass
+2026-10-04 18:09:00,B003,P1021,Visitor,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-04 18:55:00,B003,P1099,Employee,Server Room,Entry,Granted,Authorized Access,RFID
+2026-10-04 20:01:00,B003,P1077,Employee,Parking Gate,Exit,Denied,Access Restricted,Visitor Pass
+2026-10-04 21:10:00,B003,P1011,Visitor,Parking Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-04 21:39:00,B003,P1105,Employee,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-04 22:01:00,B002,P1016,Employee,Office Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-04 22:03:00,B001,P1085,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-04 22:27:00,B002,P1118,Visitor,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-05 01:49:00,B002,P1002,Visitor,Server Room,Exit,Granted,Authorized Access,Biometric
+2026-10-05 02:43:00,B002,P1199,Visitor,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-05 02:45:00,B003,P1083,Employee,Server Room,Entry,Granted,Authorized Access,RFID
+2026-10-05 03:16:00,B003,P1087,Visitor,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-05 04:48:00,B001,P1163,Visitor,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-05 05:31:00,B001,P1116,Visitor,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-05 05:41:00,B003,P1094,Visitor,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-05 08:00:00,B001,P1033,Employee,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-05 08:04:00,B002,P1155,Employee,Main Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-05 08:09:00,B001,P1175,Employee,Office Gate,Exit,Denied,Invalid Credential,Biometric
+2026-10-05 08:22:00,B003,P1134,Employee,Lab Entrance,Entry,Granted,Authorized Access,RFID
+2026-10-05 09:13:00,B002,P1127,Employee,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-05 10:04:00,B003,P1168,Employee,Office Gate,Exit,Granted,Authorized Access,RFID
+2026-10-05 11:02:00,B001,P1177,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-05 11:16:00,B002,P1106,Employee,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-05 11:42:00,B001,P1144,Visitor,Server Room,Exit,Granted,Authorized Access,Biometric
+2026-10-05 12:19:00,B003,P1058,Employee,Parking Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-05 12:47:00,B003,P1117,Visitor,Lab Entrance,Entry,Granted,Authorized Access,RFID
+2026-10-05 13:22:00,B002,P1099,Employee,Office Gate,Entry,Granted,Authorized Access,RFID
+2026-10-05 13:26:00,B001,P1105,Employee,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-05 15:57:00,B002,P1129,Employee,Parking Gate,Entry,Denied,Invalid Credential,RFID
+2026-10-05 16:43:00,B002,P1192,Visitor,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-05 17:08:00,B001,P1069,Employee,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-05 17:13:00,B001,P1164,Visitor,Office Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-05 17:42:00,B002,P1081,Visitor,Office Gate,Entry,Granted,Authorized Access,RFID
+2026-10-05 18:15:00,B002,P1102,Employee,Server Room,Exit,Granted,Authorized Access,Biometric
+2026-10-05 19:43:00,B002,P1142,Employee,Main Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-05 20:17:00,B002,P1065,Employee,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-05 21:12:00,B002,P1119,Visitor,Server Room,Exit,Granted,Authorized Access,RFID
+2026-10-05 21:18:00,B001,P1193,Employee,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-05 22:05:00,B003,P1031,Employee,Main Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-05 22:12:00,B002,P1109,Visitor,Parking Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-05 22:56:00,B001,P1179,Visitor,Office Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-05 23:23:00,B003,P1081,Employee,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-05 23:27:00,B003,P1143,Employee,Office Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-05 23:28:00,B003,P1040,Visitor,Parking Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-05 23:43:00,B002,P1167,Visitor,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-05 23:49:00,B001,P1160,Visitor,Main Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-06 00:02:00,B002,P1176,Employee,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-06 00:39:00,B003,P1033,Employee,Parking Gate,Entry,Granted,Authorized Access,RFID
+2026-10-06 01:50:00,B003,P1044,Employee,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-06 02:35:00,B001,P1123,Visitor,Main Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-06 03:15:00,B003,P1025,Employee,Lab Entrance,Entry,Granted,Authorized Access,RFID
+2026-10-06 03:23:00,B002,P1071,Visitor,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-06 04:08:00,B002,P1115,Employee,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-06 04:44:00,B002,P1055,Visitor,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-06 05:06:00,B001,P1096,Employee,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-06 06:41:00,B002,P1191,Employee,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-06 06:43:00,B002,P1117,Visitor,Main Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-06 06:46:00,B002,P1133,Employee,Server Room,Exit,Granted,Authorized Access,Biometric
+2026-10-06 06:50:00,B003,P1171,Employee,Office Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-06 07:19:00,B002,P1035,Employee,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-06 07:39:00,B002,P1083,Visitor,Main Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-06 09:26:00,B001,P1097,Employee,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-06 10:37:00,B003,P1014,Visitor,Parking Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-06 10:41:00,B001,P1121,Visitor,Office Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-06 11:02:00,B001,P1165,Employee,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-06 11:52:00,B002,P1030,Visitor,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-06 12:39:00,B001,P1095,Employee,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-06 13:25:00,B003,P1005,Visitor,Main Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-06 14:01:00,B003,P1172,Visitor,Parking Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-06 14:05:00,B003,P1196,Employee,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-06 14:31:00,B002,P1165,Visitor,Server Room,Exit,Granted,Authorized Access,RFID
+2026-10-06 15:37:00,B001,P1057,Employee,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-06 16:34:00,B003,P1026,Employee,Server Room,Entry,Granted,Authorized Access,RFID
+2026-10-06 16:43:00,B003,P1151,Visitor,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-06 17:49:00,B001,P1160,Employee,Lab Entrance,Exit,Granted,Authorized Access,RFID
+2026-10-06 19:19:00,B002,P1091,Visitor,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-06 19:24:00,B003,P1034,Employee,Lab Entrance,Entry,Granted,Authorized Access,RFID
+2026-10-06 20:04:00,B002,P1100,Employee,Parking Gate,Exit,Denied,Expired Visitor Pass,Visitor Pass
+2026-10-06 20:13:00,B003,P1107,Employee,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-06 21:44:00,B002,P1134,Employee,Main Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-06 22:12:00,B003,P1048,Visitor,Office Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-06 22:42:00,B001,P1167,Visitor,Lab Entrance,Exit,Denied,Expired Visitor Pass,Biometric
+2026-10-06 23:42:00,B003,P1127,Employee,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-07 00:22:00,B001,P1026,Visitor,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-07 00:54:00,B003,P1143,Employee,Parking Gate,Exit,Denied,Expired Visitor Pass,Visitor Pass
+2026-10-07 01:25:00,B003,P1112,Employee,Main Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-07 01:40:00,B002,P1020,Employee,Parking Gate,Entry,Granted,Authorized Access,RFID
+2026-10-07 01:49:00,B003,P1106,Visitor,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-07 02:14:00,B003,P1002,Visitor,Parking Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-07 03:55:00,B002,P1174,Visitor,Server Room,Exit,Granted,Authorized Access,Biometric
+2026-10-07 05:06:00,B002,P1000,Employee,Server Room,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-07 06:09:00,B001,P1121,Employee,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-07 06:17:00,B002,P1157,Employee,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-07 06:49:00,B002,P1044,Employee,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-07 06:55:00,B003,P1080,Visitor,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-07 07:10:00,B003,P1192,Visitor,Office Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-07 08:51:00,B001,P1138,Employee,Office Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-07 09:24:00,B002,P1100,Visitor,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-07 09:35:00,B001,P1114,Visitor,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-07 10:25:00,B001,P1021,Employee,Main Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-07 12:58:00,B002,P1084,Visitor,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-07 13:07:00,B002,P1190,Visitor,Main Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-07 14:12:00,B002,P1058,Employee,Server Room,Exit,Denied,Expired Visitor Pass,RFID
+2026-10-07 14:16:00,B003,P1008,Visitor,Lab Entrance,Exit,Denied,Access Restricted,Biometric
+2026-10-07 14:32:00,B001,P1037,Employee,Server Room,Entry,Granted,Authorized Access,RFID
+2026-10-07 14:47:00,B003,P1012,Employee,Parking Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-07 15:37:00,B003,P1069,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-07 15:41:00,B001,P1067,Visitor,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-07 17:19:00,B001,P1039,Employee,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-07 17:31:00,B003,P1101,Visitor,Server Room,Entry,Granted,Authorized Access,RFID
+2026-10-07 17:35:00,B003,P1006,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-07 18:00:00,B002,P1066,Employee,Office Gate,Exit,Denied,Expired Visitor Pass,Visitor Pass
+2026-10-07 18:41:00,B001,P1120,Employee,Main Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-07 18:44:00,B001,P1152,Visitor,Office Gate,Entry,Granted,Authorized Access,RFID
+2026-10-07 18:48:00,B003,P1078,Employee,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-07 19:22:00,B003,P1100,Visitor,Parking Gate,Entry,Denied,Access Restricted,RFID
+2026-10-07 19:55:00,B003,P1106,Employee,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-07 20:46:00,B001,P1044,Employee,Lab Entrance,Exit,Denied,Access Restricted,Visitor Pass
+2026-10-07 21:35:00,B003,P1197,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-07 23:19:00,B002,P1120,Visitor,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-07 23:38:00,B001,P1112,Employee,Office Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-07 23:56:00,B003,P1045,Employee,Lab Entrance,Exit,Denied,Invalid Credential,RFID
+2026-10-08 00:10:00,B003,P1120,Visitor,Server Room,Exit,Granted,Authorized Access,Biometric
+2026-10-08 00:30:00,B002,P1113,Visitor,Server Room,Entry,Denied,Expired Visitor Pass,RFID
+2026-10-08 01:14:00,B001,P1196,Employee,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-08 01:42:00,B003,P1186,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-08 01:56:00,B001,P1108,Employee,Parking Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-08 03:29:00,B003,P1060,Employee,Server Room,Exit,Granted,Authorized Access,Biometric
+2026-10-08 03:55:00,B003,P1013,Visitor,Server Room,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-08 03:57:00,B001,P1172,Employee,Parking Gate,Entry,Granted,Authorized Access,RFID
+2026-10-08 04:02:00,B003,P1143,Visitor,Lab Entrance,Exit,Granted,Authorized Access,RFID
+2026-10-08 06:02:00,B002,P1023,Visitor,Parking Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-08 06:04:00,B003,P1054,Visitor,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-08 07:10:00,B002,P1084,Employee,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-08 07:48:00,B003,P1145,Employee,Office Gate,Exit,Denied,Access Restricted,RFID
+2026-10-08 08:43:00,B003,P1157,Employee,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-08 09:39:00,B001,P1165,Visitor,Server Room,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-08 10:56:00,B003,P1191,Visitor,Server Room,Exit,Granted,Authorized Access,RFID
+2026-10-08 12:47:00,B003,P1059,Employee,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-08 12:53:00,B003,P1040,Employee,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-08 13:17:00,B001,P1071,Employee,Office Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-08 13:39:00,B002,P1042,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-08 13:42:00,B002,P1177,Employee,Parking Gate,Entry,Granted,Authorized Access,RFID
+2026-10-08 14:16:00,B002,P1029,Visitor,Office Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-08 15:22:00,B002,P1177,Employee,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-08 15:29:00,B002,P1044,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-08 15:33:00,B001,P1010,Visitor,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-08 16:09:00,B001,P1109,Employee,Lab Entrance,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-08 16:17:00,B001,P1103,Employee,Server Room,Exit,Granted,Authorized Access,RFID
+2026-10-08 16:52:00,B002,P1015,Employee,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-08 17:20:00,B003,P1192,Employee,Server Room,Exit,Granted,Authorized Access,RFID
+2026-10-08 18:33:00,B003,P1027,Visitor,Server Room,Entry,Denied,Access Restricted,Visitor Pass
+2026-10-08 18:39:00,B003,P1045,Visitor,Parking Gate,Entry,Granted,Authorized Access,RFID
+2026-10-08 19:43:00,B001,P1150,Visitor,Server Room,Exit,Granted,Authorized Access,RFID
+2026-10-08 21:54:00,B002,P1035,Employee,Lab Entrance,Entry,Granted,Authorized Access,RFID
+2026-10-08 22:39:00,B001,P1160,Employee,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-08 22:55:00,B003,P1003,Visitor,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-08 23:01:00,B001,P1074,Visitor,Parking Gate,Entry,Granted,Authorized Access,RFID
+2026-10-08 23:14:00,B003,P1009,Visitor,Lab Entrance,Entry,Denied,Expired Visitor Pass,RFID
+2026-10-08 23:17:00,B002,P1171,Visitor,Parking Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-08 23:26:00,B001,P1132,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-08 23:59:00,B001,P1160,Employee,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-09 00:06:00,B002,P1184,Employee,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-09 00:06:00,B003,P1118,Visitor,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-09 00:25:00,B001,P1197,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-09 00:54:00,B001,P1143,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-09 01:08:00,B001,P1198,Visitor,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-09 02:20:00,B002,P1165,Visitor,Main Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-09 03:07:00,B001,P1164,Employee,Office Gate,Exit,Denied,Access Restricted,RFID
+2026-10-09 03:37:00,B003,P1159,Visitor,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-09 03:53:00,B001,P1072,Employee,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-09 05:19:00,B002,P1001,Employee,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-09 07:14:00,B001,P1179,Employee,Server Room,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-09 07:38:00,B003,P1067,Employee,Lab Entrance,Entry,Granted,Authorized Access,RFID
+2026-10-09 07:57:00,B001,P1078,Visitor,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-09 09:22:00,B002,P1018,Employee,Server Room,Entry,Granted,Authorized Access,RFID
+2026-10-09 09:49:00,B001,P1148,Visitor,Main Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-09 10:13:00,B003,P1194,Employee,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-09 11:05:00,B002,P1002,Employee,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-09 11:22:00,B002,P1163,Employee,Server Room,Entry,Granted,Authorized Access,RFID
+2026-10-09 11:47:00,B002,P1068,Visitor,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-09 12:25:00,B002,P1047,Visitor,Office Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-09 15:22:00,B002,P1108,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-09 15:23:00,B001,P1082,Visitor,Parking Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-09 15:58:00,B003,P1119,Employee,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-09 17:37:00,B002,P1111,Employee,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-09 18:56:00,B002,P1130,Visitor,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-09 21:27:00,B001,P1088,Employee,Office Gate,Exit,Granted,Authorized Access,RFID
+2026-10-09 22:28:00,B003,P1011,Employee,Main Gate,Entry,Denied,Expired Visitor Pass,Biometric
+2026-10-10 00:25:00,B003,P1178,Employee,Lab Entrance,Entry,Granted,Authorized Access,RFID
+2026-10-10 00:58:00,B003,P1075,Employee,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-10 01:35:00,B001,P1147,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-10 01:45:00,B001,P1029,Employee,Parking Gate,Entry,Granted,Authorized Access,RFID
+2026-10-10 02:06:00,B003,P1062,Visitor,Office Gate,Entry,Granted,Authorized Access,RFID
+2026-10-10 03:19:00,B002,P1123,Employee,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-10 04:58:00,B003,P1197,Employee,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-10 06:42:00,B003,P1180,Visitor,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-10 07:06:00,B002,P1113,Employee,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-10 07:22:00,B003,P1136,Visitor,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-10 08:07:00,B002,P1023,Employee,Lab Entrance,Entry,Granted,Authorized Access,RFID
+2026-10-10 08:24:00,B002,P1028,Employee,Lab Entrance,Entry,Granted,Authorized Access,RFID
+2026-10-10 09:51:00,B001,P1030,Employee,Office Gate,Exit,Granted,Authorized Access,RFID
+2026-10-10 09:55:00,B003,P1001,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-10 10:16:00,B002,P1033,Employee,Office Gate,Entry,Denied,Invalid Credential,Visitor Pass
+2026-10-10 10:57:00,B003,P1141,Employee,Server Room,Entry,Granted,Authorized Access,RFID
+2026-10-10 11:18:00,B001,P1121,Visitor,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-10 12:55:00,B002,P1137,Visitor,Server Room,Exit,Denied,Invalid Credential,RFID
+2026-10-10 14:11:00,B001,P1066,Visitor,Parking Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-10 14:40:00,B003,P1166,Employee,Parking Gate,Entry,Granted,Authorized Access,RFID
+2026-10-10 15:21:00,B003,P1180,Employee,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-10 16:50:00,B001,P1018,Visitor,Main Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-10 17:41:00,B002,P1015,Employee,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-10 18:05:00,B003,P1131,Employee,Office Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-10 18:36:00,B003,P1047,Employee,Server Room,Entry,Denied,Access Restricted,Visitor Pass
+2026-10-10 19:28:00,B003,P1011,Visitor,Office Gate,Exit,Granted,Authorized Access,RFID
+2026-10-10 21:29:00,B002,P1176,Employee,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-10 21:52:00,B003,P1149,Employee,Office Gate,Exit,Denied,Expired Visitor Pass,Biometric
+2026-10-11 00:08:00,B001,P1058,Visitor,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-11 01:30:00,B003,P1019,Employee,Parking Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-11 01:41:00,B002,P1084,Employee,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-11 02:52:00,B003,P1033,Employee,Office Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-11 02:55:00,B001,P1187,Employee,Parking Gate,Exit,Denied,Expired Visitor Pass,RFID
+2026-10-11 02:57:00,B002,P1168,Employee,Lab Entrance,Exit,Granted,Authorized Access,RFID
+2026-10-11 03:14:00,B002,P1108,Employee,Main Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-11 05:14:00,B001,P1162,Employee,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-11 05:35:00,B002,P1146,Visitor,Office Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-11 06:42:00,B002,P1121,Visitor,Server Room,Entry,Granted,Authorized Access,RFID
+2026-10-11 06:43:00,B001,P1121,Employee,Parking Gate,Exit,Denied,Access Restricted,Biometric
+2026-10-11 07:10:00,B002,P1129,Employee,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-11 07:38:00,B001,P1144,Employee,Lab Entrance,Exit,Denied,Access Restricted,Visitor Pass
+2026-10-11 07:42:00,B002,P1116,Visitor,Server Room,Entry,Granted,Authorized Access,RFID
+2026-10-11 08:28:00,B001,P1076,Employee,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-11 08:47:00,B003,P1056,Employee,Office Gate,Exit,Granted,Authorized Access,RFID
+2026-10-11 09:28:00,B001,P1098,Employee,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-11 11:04:00,B002,P1111,Employee,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-11 11:14:00,B001,P1175,Visitor,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-11 11:20:00,B002,P1080,Visitor,Main Gate,Entry,Denied,Invalid Credential,Biometric
+2026-10-11 12:07:00,B001,P1006,Employee,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-11 12:47:00,B001,P1015,Employee,Office Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-11 14:17:00,B001,P1079,Employee,Office Gate,Exit,Granted,Authorized Access,RFID
+2026-10-11 14:57:00,B003,P1165,Visitor,Parking Gate,Entry,Denied,Invalid Credential,Biometric
+2026-10-11 15:46:00,B003,P1036,Visitor,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-11 16:08:00,B003,P1171,Employee,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-11 16:32:00,B001,P1156,Visitor,Office Gate,Entry,Denied,Expired Visitor Pass,RFID
+2026-10-11 16:54:00,B003,P1158,Visitor,Main Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-11 18:06:00,B002,P1128,Employee,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-11 18:34:00,B002,P1141,Visitor,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-11 18:35:00,B003,P1145,Visitor,Lab Entrance,Exit,Granted,Authorized Access,RFID
+2026-10-11 19:31:00,B002,P1175,Visitor,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-11 20:35:00,B001,P1099,Visitor,Main Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-11 20:39:00,B001,P1155,Employee,Office Gate,Exit,Granted,Authorized Access,RFID
+2026-10-11 20:50:00,B002,P1180,Visitor,Office Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-11 20:55:00,B001,P1144,Employee,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-11 21:32:00,B003,P1017,Employee,Office Gate,Entry,Granted,Authorized Access,RFID
+2026-10-11 22:28:00,B002,P1006,Employee,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-11 23:19:00,B001,P1033,Visitor,Parking Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-12 02:13:00,B001,P1130,Visitor,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-12 02:43:00,B003,P1156,Visitor,Parking Gate,Entry,Granted,Authorized Access,RFID
+2026-10-12 03:19:00,B002,P1092,Employee,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-12 03:51:00,B003,P1136,Visitor,Main Gate,Exit,Denied,Expired Visitor Pass,Visitor Pass
+2026-10-12 04:23:00,B003,P1012,Visitor,Main Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-12 05:11:00,B002,P1162,Employee,Main Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-12 05:58:00,B002,P1053,Employee,Office Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-12 07:42:00,B003,P1147,Employee,Parking Gate,Exit,Denied,Access Restricted,Visitor Pass
+2026-10-12 07:46:00,B002,P1150,Employee,Server Room,Entry,Granted,Authorized Access,RFID
+2026-10-12 08:08:00,B003,P1124,Employee,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-12 08:42:00,B001,P1161,Employee,Server Room,Exit,Granted,Authorized Access,Biometric
+2026-10-12 09:28:00,B001,P1147,Employee,Main Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-12 09:45:00,B003,P1008,Employee,Main Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-12 11:09:00,B001,P1161,Employee,Parking Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-12 11:40:00,B002,P1055,Visitor,Server Room,Exit,Granted,Authorized Access,Biometric
+2026-10-12 11:42:00,B002,P1117,Visitor,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-12 13:03:00,B001,P1160,Employee,Server Room,Exit,Granted,Authorized Access,RFID
+2026-10-12 14:24:00,B003,P1023,Visitor,Office Gate,Exit,Denied,Invalid Credential,RFID
+2026-10-12 18:05:00,B002,P1072,Employee,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-12 19:37:00,B003,P1127,Visitor,Office Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-12 20:25:00,B001,P1071,Employee,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-12 20:26:00,B001,P1088,Visitor,Office Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-12 21:13:00,B002,P1019,Employee,Main Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-12 21:21:00,B001,P1037,Employee,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-12 22:07:00,B003,P1176,Employee,Lab Entrance,Exit,Denied,Invalid Credential,Visitor Pass
+2026-10-12 22:59:00,B002,P1035,Visitor,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-12 23:38:00,B001,P1087,Employee,Server Room,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-13 00:30:00,B003,P1103,Visitor,Lab Entrance,Exit,Granted,Authorized Access,RFID
+2026-10-13 00:55:00,B003,P1160,Employee,Lab Entrance,Entry,Denied,Expired Visitor Pass,Biometric
+2026-10-13 01:27:00,B002,P1094,Employee,Parking Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-13 01:40:00,B001,P1112,Employee,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-13 03:05:00,B003,P1064,Visitor,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-13 03:13:00,B003,P1099,Employee,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-13 03:19:00,B001,P1046,Employee,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-13 03:29:00,B001,P1176,Employee,Parking Gate,Entry,Denied,Invalid Credential,Visitor Pass
+2026-10-13 03:33:00,B002,P1038,Visitor,Office Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-13 03:37:00,B003,P1177,Visitor,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-13 04:09:00,B001,P1098,Visitor,Office Gate,Entry,Granted,Authorized Access,RFID
+2026-10-13 04:26:00,B003,P1101,Employee,Office Gate,Exit,Granted,Authorized Access,RFID
+2026-10-13 05:18:00,B002,P1087,Visitor,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-13 05:30:00,B002,P1196,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-13 05:33:00,B002,P1067,Employee,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-13 05:43:00,B002,P1070,Visitor,Server Room,Entry,Granted,Authorized Access,RFID
+2026-10-13 07:00:00,B002,P1022,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-13 08:08:00,B001,P1057,Visitor,Office Gate,Entry,Denied,Access Restricted,RFID
+2026-10-13 08:54:00,B002,P1185,Visitor,Lab Entrance,Entry,Granted,Authorized Access,RFID
+2026-10-13 09:21:00,B001,P1154,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-13 09:44:00,B002,P1100,Visitor,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-13 10:00:00,B002,P1065,Employee,Main Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-13 11:03:00,B001,P1157,Employee,Office Gate,Entry,Denied,Access Restricted,RFID
+2026-10-13 11:44:00,B002,P1014,Visitor,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-13 11:56:00,B003,P1081,Visitor,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-13 13:25:00,B001,P1067,Employee,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-13 13:45:00,B001,P1125,Employee,Parking Gate,Entry,Granted,Authorized Access,RFID
+2026-10-13 14:42:00,B002,P1134,Employee,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-13 14:52:00,B002,P1067,Employee,Lab Entrance,Exit,Granted,Authorized Access,RFID
+2026-10-13 15:29:00,B003,P1003,Visitor,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-13 15:49:00,B001,P1020,Employee,Parking Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-13 16:39:00,B002,P1046,Visitor,Office Gate,Exit,Denied,Expired Visitor Pass,Biometric
+2026-10-13 16:44:00,B002,P1180,Visitor,Office Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-13 16:55:00,B003,P1148,Employee,Lab Entrance,Entry,Granted,Authorized Access,RFID
+2026-10-13 17:35:00,B002,P1134,Visitor,Office Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-13 18:14:00,B002,P1192,Employee,Office Gate,Entry,Granted,Authorized Access,RFID
+2026-10-13 18:29:00,B002,P1087,Employee,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-13 19:45:00,B001,P1013,Employee,Server Room,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-13 20:56:00,B003,P1123,Visitor,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-13 21:03:00,B003,P1097,Visitor,Main Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-13 21:22:00,B003,P1153,Visitor,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-13 21:24:00,B001,P1001,Visitor,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-13 21:24:00,B001,P1138,Employee,Office Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-13 23:26:00,B002,P1168,Employee,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-14 00:23:00,B003,P1009,Employee,Main Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-14 01:03:00,B001,P1008,Visitor,Office Gate,Exit,Granted,Authorized Access,RFID
+2026-10-14 03:05:00,B001,P1124,Employee,Office Gate,Entry,Denied,Access Restricted,Visitor Pass
+2026-10-14 03:15:00,B003,P1153,Employee,Lab Entrance,Exit,Granted,Authorized Access,RFID
+2026-10-14 04:05:00,B001,P1093,Employee,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-14 04:34:00,B001,P1169,Visitor,Parking Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-14 04:42:00,B003,P1076,Employee,Office Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-14 05:22:00,B002,P1011,Visitor,Server Room,Entry,Granted,Authorized Access,RFID
+2026-10-14 08:31:00,B001,P1131,Employee,Main Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-14 08:53:00,B001,P1195,Employee,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-14 09:23:00,B003,P1094,Employee,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-14 09:35:00,B001,P1184,Employee,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-14 09:41:00,B003,P1100,Employee,Office Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-14 10:11:00,B003,P1142,Employee,Server Room,Exit,Granted,Authorized Access,RFID
+2026-10-14 10:22:00,B002,P1057,Visitor,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-14 10:56:00,B002,P1044,Employee,Office Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-14 11:10:00,B003,P1199,Visitor,Main Gate,Exit,Denied,Access Restricted,Biometric
+2026-10-14 12:47:00,B003,P1025,Visitor,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-14 13:58:00,B002,P1135,Employee,Office Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-14 15:37:00,B002,P1035,Employee,Office Gate,Entry,Granted,Authorized Access,RFID
+2026-10-14 15:58:00,B002,P1105,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-14 16:39:00,B002,P1161,Employee,Office Gate,Entry,Granted,Authorized Access,RFID
+2026-10-14 16:51:00,B001,P1072,Visitor,Server Room,Exit,Denied,Access Restricted,RFID
+2026-10-14 16:59:00,B001,P1024,Visitor,Lab Entrance,Entry,Denied,Access Restricted,RFID
+2026-10-14 17:43:00,B001,P1166,Employee,Server Room,Exit,Denied,Access Restricted,Biometric
+2026-10-14 18:04:00,B001,P1126,Visitor,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-14 19:00:00,B002,P1124,Employee,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-14 20:07:00,B003,P1013,Visitor,Main Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-14 20:38:00,B001,P1103,Visitor,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-14 20:48:00,B001,P1036,Employee,Server Room,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-14 21:52:00,B003,P1043,Employee,Parking Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-14 22:21:00,B001,P1133,Employee,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-14 22:54:00,B001,P1195,Visitor,Office Gate,Entry,Denied,Access Restricted,Biometric
+2026-10-14 23:41:00,B003,P1029,Employee,Lab Entrance,Entry,Denied,Invalid Credential,Visitor Pass
+2026-10-15 00:10:00,B003,P1087,Visitor,Parking Gate,Exit,Denied,Expired Visitor Pass,RFID
+2026-10-15 01:21:00,B002,P1035,Employee,Office Gate,Exit,Granted,Authorized Access,RFID
+2026-10-15 01:29:00,B001,P1102,Visitor,Server Room,Entry,Granted,Authorized Access,RFID
+2026-10-15 01:54:00,B003,P1033,Employee,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-15 03:21:00,B003,P1074,Visitor,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-15 03:40:00,B002,P1122,Employee,Server Room,Entry,Granted,Authorized Access,RFID
+2026-10-15 05:16:00,B003,P1057,Visitor,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-15 05:30:00,B003,P1199,Employee,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-15 06:10:00,B001,P1175,Employee,Main Gate,Entry,Denied,Invalid Credential,Biometric
+2026-10-15 06:24:00,B003,P1069,Visitor,Server Room,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-15 06:52:00,B003,P1103,Employee,Server Room,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-15 07:10:00,B002,P1117,Employee,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-15 07:13:00,B003,P1132,Employee,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-15 08:36:00,B003,P1071,Employee,Office Gate,Exit,Denied,Invalid Credential,Biometric
+2026-10-15 08:39:00,B003,P1013,Visitor,Office Gate,Exit,Granted,Authorized Access,RFID
+2026-10-15 09:20:00,B002,P1129,Employee,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-15 10:26:00,B002,P1105,Visitor,Main Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-15 11:28:00,B002,P1044,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-15 12:35:00,B003,P1100,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-15 13:27:00,B003,P1013,Visitor,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-15 14:19:00,B003,P1089,Visitor,Parking Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-15 16:10:00,B001,P1195,Employee,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-15 17:23:00,B001,P1116,Employee,Main Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-15 17:26:00,B001,P1093,Employee,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-15 17:38:00,B002,P1134,Employee,Office Gate,Entry,Granted,Authorized Access,RFID
+2026-10-15 18:36:00,B003,P1061,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-15 18:43:00,B001,P1118,Visitor,Lab Entrance,Entry,Denied,Expired Visitor Pass,Biometric
+2026-10-15 19:08:00,B003,P1195,Visitor,Server Room,Exit,Granted,Authorized Access,RFID
+2026-10-15 19:56:00,B003,P1061,Employee,Server Room,Exit,Granted,Authorized Access,Biometric
+2026-10-15 20:12:00,B003,P1107,Employee,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-15 20:21:00,B002,P1034,Visitor,Lab Entrance,Entry,Granted,Authorized Access,RFID
+2026-10-15 21:32:00,B003,P1117,Employee,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-15 22:13:00,B002,P1130,Visitor,Office Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-15 22:23:00,B002,P1136,Employee,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-15 22:47:00,B001,P1092,Employee,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-15 23:40:00,B002,P1070,Visitor,Office Gate,Entry,Denied,Invalid Credential,RFID
+2026-10-15 23:40:00,B001,P1138,Visitor,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-16 00:03:00,B002,P1153,Employee,Lab Entrance,Exit,Denied,Expired Visitor Pass,Visitor Pass
+2026-10-16 00:06:00,B003,P1168,Employee,Parking Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-16 00:44:00,B002,P1048,Employee,Lab Entrance,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-16 02:09:00,B002,P1027,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-16 02:30:00,B002,P1143,Visitor,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-16 02:37:00,B001,P1104,Employee,Lab Entrance,Exit,Granted,Authorized Access,RFID
+2026-10-16 03:25:00,B001,P1154,Visitor,Main Gate,Exit,Denied,Expired Visitor Pass,Visitor Pass
+2026-10-16 03:46:00,B002,P1035,Visitor,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-16 04:02:00,B001,P1079,Visitor,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-16 06:01:00,B003,P1185,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-16 07:39:00,B002,P1154,Employee,Main Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-16 08:38:00,B002,P1191,Visitor,Server Room,Exit,Granted,Authorized Access,RFID
+2026-10-16 08:39:00,B003,P1140,Employee,Parking Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-16 08:42:00,B003,P1090,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-16 09:16:00,B003,P1018,Employee,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-16 10:28:00,B001,P1036,Visitor,Office Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-16 10:52:00,B002,P1162,Employee,Parking Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-16 15:46:00,B002,P1056,Visitor,Lab Entrance,Entry,Granted,Authorized Access,RFID
+2026-10-16 16:07:00,B003,P1200,Visitor,Office Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-16 16:52:00,B003,P1112,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-16 16:58:00,B003,P1048,Visitor,Parking Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-16 17:46:00,B002,P1196,Employee,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-16 17:56:00,B002,P1070,Visitor,Main Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-16 18:19:00,B003,P1137,Visitor,Server Room,Exit,Granted,Authorized Access,RFID
+2026-10-16 19:21:00,B001,P1064,Visitor,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-16 19:55:00,B003,P1025,Visitor,Office Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-16 23:35:00,B002,P1035,Employee,Office Gate,Exit,Denied,Invalid Credential,RFID
+2026-10-17 00:12:00,B002,P1111,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-17 01:05:00,B003,P1103,Visitor,Server Room,Entry,Granted,Authorized Access,RFID
+2026-10-17 01:18:00,B001,P1089,Visitor,Server Room,Entry,Denied,Expired Visitor Pass,Visitor Pass
+2026-10-17 01:28:00,B001,P1191,Visitor,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-17 02:36:00,B002,P1008,Employee,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-17 03:32:00,B001,P1151,Employee,Office Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-17 03:45:00,B001,P1110,Employee,Parking Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-17 03:54:00,B003,P1126,Visitor,Parking Gate,Exit,Denied,Invalid Credential,Visitor Pass
+2026-10-17 06:59:00,B001,P1129,Visitor,Lab Entrance,Entry,Granted,Authorized Access,RFID
+2026-10-17 07:07:00,B003,P1129,Employee,Server Room,Entry,Granted,Authorized Access,RFID
+2026-10-17 07:16:00,B002,P1126,Employee,Parking Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-17 07:40:00,B002,P1015,Visitor,Office Gate,Entry,Granted,Authorized Access,RFID
+2026-10-17 07:46:00,B003,P1099,Visitor,Main Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-17 08:23:00,B002,P1033,Employee,Office Gate,Entry,Granted,Authorized Access,RFID
+2026-10-17 08:55:00,B001,P1090,Employee,Main Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-17 09:07:00,B001,P1142,Visitor,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-17 09:27:00,B002,P1130,Employee,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-17 09:51:00,B002,P1042,Visitor,Server Room,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-17 10:29:00,B001,P1019,Visitor,Server Room,Exit,Granted,Authorized Access,Biometric
+2026-10-17 10:34:00,B003,P1029,Visitor,Parking Gate,Entry,Granted,Authorized Access,RFID
+2026-10-17 11:09:00,B001,P1051,Employee,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-17 11:38:00,B002,P1122,Employee,Office Gate,Exit,Denied,Access Restricted,Visitor Pass
+2026-10-17 11:58:00,B002,P1159,Visitor,Main Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-17 12:08:00,B003,P1048,Employee,Server Room,Exit,Granted,Authorized Access,RFID
+2026-10-17 12:20:00,B001,P1065,Employee,Parking Gate,Exit,Denied,Expired Visitor Pass,Biometric
+2026-10-17 12:49:00,B001,P1060,Employee,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-17 12:52:00,B002,P1153,Employee,Office Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-17 13:34:00,B002,P1093,Employee,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-17 14:17:00,B001,P1104,Employee,Server Room,Entry,Denied,Access Restricted,Visitor Pass
+2026-10-17 14:41:00,B001,P1006,Employee,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-17 15:31:00,B001,P1049,Visitor,Server Room,Exit,Granted,Authorized Access,RFID
+2026-10-17 15:32:00,B002,P1125,Visitor,Office Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-17 16:14:00,B003,P1052,Employee,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-17 16:57:00,B002,P1145,Employee,Office Gate,Exit,Granted,Authorized Access,RFID
+2026-10-17 17:20:00,B003,P1133,Employee,Main Gate,Exit,Denied,Expired Visitor Pass,Visitor Pass
+2026-10-17 17:31:00,B002,P1142,Employee,Lab Entrance,Entry,Granted,Authorized Access,RFID
+2026-10-17 18:20:00,B002,P1125,Visitor,Parking Gate,Entry,Denied,Expired Visitor Pass,Visitor Pass
+2026-10-17 18:34:00,B002,P1031,Visitor,Main Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-17 18:35:00,B002,P1120,Visitor,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-17 19:31:00,B003,P1092,Employee,Main Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-17 21:07:00,B001,P1126,Employee,Parking Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-17 21:11:00,B001,P1080,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-17 23:25:00,B002,P1128,Visitor,Lab Entrance,Entry,Granted,Authorized Access,RFID
+2026-10-17 23:31:00,B003,P1160,Employee,Server Room,Entry,Granted,Authorized Access,RFID
+2026-10-18 00:45:00,B003,P1163,Visitor,Server Room,Entry,Denied,Expired Visitor Pass,Biometric
+2026-10-18 01:30:00,B002,P1037,Employee,Main Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-18 01:33:00,B001,P1131,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-18 03:21:00,B001,P1178,Employee,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-18 05:52:00,B003,P1035,Visitor,Lab Entrance,Entry,Granted,Authorized Access,RFID
+2026-10-18 05:56:00,B002,P1187,Employee,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-18 07:28:00,B003,P1010,Visitor,Lab Entrance,Entry,Denied,Expired Visitor Pass,Visitor Pass
+2026-10-18 08:00:00,B003,P1041,Employee,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-18 08:19:00,B002,P1193,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-18 08:24:00,B002,P1151,Visitor,Office Gate,Entry,Granted,Authorized Access,RFID
+2026-10-18 08:45:00,B002,P1030,Employee,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-18 08:47:00,B003,P1113,Employee,Main Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-18 09:06:00,B001,P1095,Visitor,Office Gate,Entry,Denied,Expired Visitor Pass,Biometric
+2026-10-18 09:28:00,B001,P1154,Employee,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-18 09:50:00,B003,P1065,Employee,Lab Entrance,Entry,Granted,Authorized Access,RFID
+2026-10-18 11:01:00,B002,P1142,Visitor,Server Room,Exit,Denied,Invalid Credential,Biometric
+2026-10-18 12:12:00,B001,P1187,Visitor,Office Gate,Exit,Denied,Expired Visitor Pass,Visitor Pass
+2026-10-18 12:17:00,B003,P1113,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-18 13:28:00,B003,P1197,Visitor,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-18 13:44:00,B002,P1114,Visitor,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-18 14:31:00,B003,P1197,Visitor,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-18 14:41:00,B002,P1073,Employee,Server Room,Exit,Granted,Authorized Access,RFID
+2026-10-18 15:09:00,B003,P1016,Visitor,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-18 15:12:00,B001,P1104,Visitor,Lab Entrance,Entry,Granted,Authorized Access,RFID
+2026-10-18 15:20:00,B002,P1022,Employee,Main Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-18 15:54:00,B001,P1180,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-18 16:27:00,B003,P1155,Visitor,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-18 18:05:00,B002,P1048,Employee,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-18 20:07:00,B003,P1164,Employee,Parking Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-18 21:31:00,B001,P1152,Visitor,Office Gate,Exit,Denied,Expired Visitor Pass,RFID
+2026-10-18 23:36:00,B001,P1023,Visitor,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-19 00:04:00,B001,P1001,Employee,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-19 00:12:00,B002,P1166,Visitor,Parking Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-19 00:35:00,B001,P1122,Employee,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-19 01:15:00,B003,P1077,Employee,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-19 01:30:00,B001,P1148,Employee,Office Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-19 01:43:00,B002,P1077,Employee,Main Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-19 02:04:00,B002,P1116,Visitor,Main Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-19 02:14:00,B003,P1018,Employee,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-19 02:41:00,B002,P1163,Visitor,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-19 02:58:00,B001,P1199,Visitor,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-19 03:02:00,B001,P1099,Employee,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-19 03:17:00,B001,P1101,Visitor,Office Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-19 03:30:00,B003,P1031,Employee,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-19 04:31:00,B003,P1056,Employee,Office Gate,Entry,Granted,Authorized Access,RFID
+2026-10-19 04:33:00,B001,P1067,Visitor,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-19 05:23:00,B002,P1043,Employee,Lab Entrance,Exit,Granted,Authorized Access,RFID
+2026-10-19 07:06:00,B003,P1054,Visitor,Main Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-19 08:36:00,B002,P1187,Visitor,Lab Entrance,Entry,Granted,Authorized Access,RFID
+2026-10-19 08:36:00,B003,P1051,Employee,Parking Gate,Entry,Granted,Authorized Access,RFID
+2026-10-19 09:28:00,B002,P1092,Employee,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-19 09:45:00,B001,P1164,Visitor,Server Room,Exit,Denied,Invalid Credential,Visitor Pass
+2026-10-19 09:53:00,B002,P1139,Visitor,Office Gate,Exit,Denied,Access Restricted,RFID
+2026-10-19 10:54:00,B002,P1047,Visitor,Parking Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-19 12:08:00,B002,P1023,Employee,Office Gate,Exit,Granted,Authorized Access,RFID
+2026-10-19 13:11:00,B001,P1126,Employee,Server Room,Exit,Granted,Authorized Access,RFID
+2026-10-19 14:34:00,B001,P1066,Visitor,Main Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-19 15:02:00,B002,P1140,Visitor,Server Room,Entry,Denied,Access Restricted,RFID
+2026-10-19 16:41:00,B001,P1115,Visitor,Parking Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-19 17:42:00,B001,P1120,Employee,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-19 17:56:00,B003,P1079,Visitor,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-19 19:13:00,B001,P1145,Employee,Office Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-19 19:21:00,B002,P1147,Visitor,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-19 19:59:00,B002,P1080,Visitor,Lab Entrance,Exit,Denied,Expired Visitor Pass,Visitor Pass
+2026-10-19 20:11:00,B001,P1137,Employee,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-19 21:10:00,B003,P1020,Employee,Lab Entrance,Exit,Granted,Authorized Access,RFID
+2026-10-19 21:45:00,B001,P1185,Visitor,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-20 00:49:00,B002,P1137,Employee,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-20 00:53:00,B003,P1168,Employee,Server Room,Entry,Granted,Authorized Access,RFID
+2026-10-20 00:55:00,B001,P1060,Employee,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-20 02:22:00,B002,P1025,Employee,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-20 02:33:00,B001,P1161,Visitor,Main Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-20 03:16:00,B002,P1120,Visitor,Server Room,Exit,Granted,Authorized Access,Biometric
+2026-10-20 03:57:00,B001,P1184,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-20 04:57:00,B001,P1168,Employee,Office Gate,Exit,Denied,Expired Visitor Pass,RFID
+2026-10-20 05:06:00,B002,P1141,Employee,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-20 08:22:00,B002,P1022,Employee,Office Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-20 09:42:00,B002,P1110,Visitor,Office Gate,Entry,Granted,Authorized Access,RFID
+2026-10-20 10:30:00,B001,P1110,Employee,Server Room,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-20 12:50:00,B001,P1057,Employee,Main Gate,Entry,Denied,Access Restricted,Biometric
+2026-10-20 14:18:00,B001,P1134,Employee,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-20 15:43:00,B001,P1143,Employee,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-20 18:50:00,B002,P1135,Employee,Server Room,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-20 19:07:00,B002,P1100,Employee,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-20 20:06:00,B002,P1171,Visitor,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-20 22:32:00,B001,P1141,Visitor,Main Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-20 23:27:00,B001,P1074,Employee,Parking Gate,Entry,Granted,Authorized Access,RFID
+2026-10-20 23:34:00,B001,P1109,Employee,Office Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-21 00:01:00,B003,P1179,Visitor,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-21 00:13:00,B002,P1058,Employee,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-21 00:18:00,B001,P1132,Visitor,Server Room,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-21 01:48:00,B001,P1143,Employee,Server Room,Entry,Denied,Access Restricted,Biometric
+2026-10-21 02:00:00,B002,P1166,Visitor,Main Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-21 02:19:00,B001,P1064,Visitor,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-21 02:29:00,B002,P1077,Visitor,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-21 02:42:00,B003,P1030,Visitor,Office Gate,Exit,Granted,Authorized Access,RFID
+2026-10-21 02:53:00,B003,P1141,Visitor,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-21 03:56:00,B003,P1075,Employee,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-21 04:01:00,B003,P1060,Employee,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-21 04:34:00,B001,P1013,Employee,Office Gate,Exit,Denied,Expired Visitor Pass,Visitor Pass
+2026-10-21 05:11:00,B001,P1200,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-21 05:51:00,B001,P1083,Visitor,Lab Entrance,Exit,Granted,Authorized Access,RFID
+2026-10-21 05:56:00,B003,P1005,Visitor,Parking Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-21 06:10:00,B003,P1074,Employee,Server Room,Exit,Denied,Access Restricted,Visitor Pass
+2026-10-21 06:43:00,B002,P1086,Employee,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-21 07:01:00,B001,P1068,Employee,Lab Entrance,Entry,Granted,Authorized Access,RFID
+2026-10-21 07:03:00,B003,P1186,Visitor,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-21 07:05:00,B003,P1006,Visitor,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-21 10:13:00,B001,P1096,Employee,Main Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-21 10:46:00,B001,P1006,Employee,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-21 11:35:00,B002,P1052,Visitor,Main Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-21 12:18:00,B001,P1060,Employee,Parking Gate,Entry,Granted,Authorized Access,RFID
+2026-10-21 12:36:00,B001,P1098,Employee,Server Room,Exit,Granted,Authorized Access,RFID
+2026-10-21 15:18:00,B002,P1133,Employee,Office Gate,Exit,Denied,Invalid Credential,RFID
+2026-10-21 15:35:00,B003,P1160,Employee,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-21 15:36:00,B001,P1071,Visitor,Lab Entrance,Entry,Granted,Authorized Access,RFID
+2026-10-21 16:38:00,B003,P1162,Visitor,Server Room,Entry,Denied,Expired Visitor Pass,Visitor Pass
+2026-10-21 16:48:00,B003,P1094,Visitor,Office Gate,Exit,Granted,Authorized Access,RFID
+2026-10-21 16:58:00,B002,P1161,Employee,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-21 19:47:00,B003,P1161,Employee,Server Room,Entry,Granted,Authorized Access,RFID
+2026-10-21 21:11:00,B001,P1097,Visitor,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-21 21:27:00,B002,P1030,Visitor,Parking Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-21 21:58:00,B002,P1018,Visitor,Main Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-21 22:04:00,B002,P1063,Visitor,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-21 23:39:00,B001,P1046,Employee,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-22 00:12:00,B002,P1035,Employee,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-22 00:17:00,B002,P1083,Employee,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-22 04:48:00,B003,P1014,Visitor,Office Gate,Entry,Granted,Authorized Access,RFID
+2026-10-22 05:45:00,B003,P1169,Visitor,Parking Gate,Exit,Denied,Access Restricted,Visitor Pass
+2026-10-22 06:24:00,B003,P1015,Visitor,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-22 07:28:00,B002,P1057,Employee,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-22 08:17:00,B003,P1199,Employee,Server Room,Exit,Granted,Authorized Access,Biometric
+2026-10-22 11:39:00,B002,P1074,Employee,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-22 12:08:00,B002,P1165,Employee,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-22 12:27:00,B002,P1190,Visitor,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-22 12:47:00,B001,P1087,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-22 12:55:00,B003,P1069,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-22 14:16:00,B002,P1137,Employee,Office Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-22 14:28:00,B001,P1061,Visitor,Server Room,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-22 14:38:00,B002,P1182,Employee,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-22 14:41:00,B003,P1039,Employee,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-22 15:03:00,B001,P1125,Visitor,Server Room,Exit,Granted,Authorized Access,Biometric
+2026-10-22 15:37:00,B002,P1046,Visitor,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-22 15:55:00,B001,P1061,Employee,Office Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-22 16:30:00,B003,P1143,Employee,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-22 16:34:00,B003,P1047,Employee,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-22 17:05:00,B002,P1001,Visitor,Main Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-22 17:30:00,B002,P1166,Employee,Server Room,Exit,Denied,Invalid Credential,Visitor Pass
+2026-10-22 19:13:00,B001,P1032,Employee,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-22 19:43:00,B002,P1081,Employee,Office Gate,Entry,Granted,Authorized Access,RFID
+2026-10-22 20:41:00,B002,P1006,Visitor,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-22 22:32:00,B003,P1102,Employee,Parking Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-22 23:29:00,B001,P1081,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-22 23:51:00,B003,P1187,Visitor,Main Gate,Exit,Denied,Access Restricted,Visitor Pass
+2026-10-23 01:14:00,B002,P1127,Visitor,Office Gate,Entry,Granted,Authorized Access,RFID
+2026-10-23 02:12:00,B001,P1104,Employee,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-23 02:27:00,B002,P1119,Employee,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-23 02:28:00,B002,P1028,Visitor,Lab Entrance,Entry,Denied,Expired Visitor Pass,Visitor Pass
+2026-10-23 03:00:00,B002,P1066,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-23 04:32:00,B002,P1179,Employee,Server Room,Exit,Granted,Authorized Access,Biometric
+2026-10-23 04:58:00,B001,P1073,Employee,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-23 05:47:00,B003,P1070,Employee,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-23 06:07:00,B002,P1173,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-23 07:08:00,B001,P1155,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-23 07:29:00,B002,P1030,Visitor,Parking Gate,Entry,Granted,Authorized Access,RFID
+2026-10-23 07:57:00,B002,P1098,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-23 08:14:00,B002,P1160,Employee,Main Gate,Entry,Denied,Access Restricted,Biometric
+2026-10-23 08:31:00,B001,P1182,Employee,Main Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-23 09:27:00,B003,P1027,Employee,Office Gate,Exit,Granted,Authorized Access,RFID
+2026-10-23 09:46:00,B001,P1147,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-23 09:56:00,B001,P1119,Employee,Parking Gate,Exit,Denied,Invalid Credential,RFID
+2026-10-23 10:28:00,B001,P1072,Employee,Office Gate,Exit,Granted,Authorized Access,RFID
+2026-10-23 11:41:00,B003,P1065,Employee,Main Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-23 14:54:00,B002,P1044,Employee,Server Room,Exit,Granted,Authorized Access,RFID
+2026-10-23 15:00:00,B001,P1188,Employee,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-23 15:15:00,B002,P1000,Employee,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-23 15:25:00,B003,P1072,Employee,Office Gate,Entry,Granted,Authorized Access,RFID
+2026-10-23 16:22:00,B003,P1014,Visitor,Lab Entrance,Entry,Denied,Invalid Credential,Biometric
+2026-10-23 16:47:00,B002,P1071,Visitor,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-23 18:11:00,B002,P1079,Employee,Office Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-23 18:38:00,B001,P1021,Employee,Server Room,Exit,Granted,Authorized Access,RFID
+2026-10-23 18:51:00,B003,P1115,Employee,Office Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-23 19:30:00,B003,P1007,Visitor,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-23 22:19:00,B001,P1007,Employee,Parking Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-23 22:44:00,B003,P1178,Employee,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-23 22:53:00,B003,P1157,Visitor,Office Gate,Entry,Granted,Authorized Access,RFID
+2026-10-24 00:12:00,B001,P1084,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-24 01:26:00,B002,P1157,Employee,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-24 02:08:00,B002,P1019,Employee,Server Room,Exit,Denied,Expired Visitor Pass,RFID
+2026-10-24 02:13:00,B002,P1144,Visitor,Server Room,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-24 04:32:00,B001,P1174,Visitor,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-24 05:32:00,B001,P1161,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-24 09:16:00,B001,P1080,Employee,Office Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-24 09:29:00,B003,P1036,Employee,Office Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-24 10:55:00,B002,P1061,Employee,Office Gate,Exit,Granted,Authorized Access,RFID
+2026-10-24 12:09:00,B003,P1129,Visitor,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-24 12:16:00,B003,P1017,Visitor,Server Room,Exit,Granted,Authorized Access,Biometric
+2026-10-24 15:22:00,B001,P1108,Visitor,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-24 15:33:00,B003,P1083,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-24 15:53:00,B002,P1159,Employee,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-24 17:20:00,B002,P1151,Employee,Lab Entrance,Exit,Granted,Authorized Access,RFID
+2026-10-24 17:28:00,B003,P1093,Visitor,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-24 18:27:00,B002,P1175,Employee,Server Room,Entry,Granted,Authorized Access,RFID
+2026-10-24 19:22:00,B003,P1173,Employee,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-24 20:17:00,B003,P1161,Employee,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-24 21:02:00,B001,P1077,Visitor,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-24 21:43:00,B001,P1080,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-24 22:32:00,B001,P1084,Employee,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-24 22:35:00,B002,P1095,Employee,Lab Entrance,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-24 22:58:00,B003,P1022,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-24 23:20:00,B001,P1119,Employee,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-25 00:24:00,B002,P1117,Visitor,Parking Gate,Exit,Denied,Expired Visitor Pass,Visitor Pass
+2026-10-25 02:42:00,B002,P1189,Visitor,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-25 03:54:00,B002,P1138,Employee,Server Room,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-25 04:08:00,B003,P1040,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-25 05:00:00,B001,P1048,Visitor,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-25 05:27:00,B002,P1172,Visitor,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-25 05:39:00,B003,P1135,Employee,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-25 05:51:00,B003,P1135,Employee,Office Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-25 09:34:00,B002,P1052,Visitor,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-25 09:46:00,B002,P1019,Visitor,Office Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-25 10:04:00,B001,P1052,Employee,Server Room,Exit,Granted,Authorized Access,RFID
+2026-10-25 10:41:00,B001,P1047,Employee,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-25 11:06:00,B003,P1180,Employee,Office Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-25 11:32:00,B002,P1198,Visitor,Lab Entrance,Exit,Granted,Authorized Access,RFID
+2026-10-25 11:33:00,B001,P1118,Visitor,Office Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-25 12:05:00,B003,P1154,Visitor,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-25 13:03:00,B001,P1032,Employee,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-25 13:11:00,B001,P1063,Employee,Server Room,Entry,Denied,Invalid Credential,Visitor Pass
+2026-10-25 13:46:00,B002,P1116,Visitor,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-25 13:59:00,B001,P1180,Employee,Office Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-25 14:02:00,B003,P1125,Visitor,Parking Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-25 14:03:00,B001,P1150,Visitor,Office Gate,Entry,Denied,Invalid Credential,RFID
+2026-10-25 14:26:00,B003,P1128,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-25 14:27:00,B002,P1151,Visitor,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-25 15:34:00,B001,P1004,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-25 16:08:00,B002,P1056,Visitor,Office Gate,Entry,Denied,Access Restricted,RFID
+2026-10-25 16:13:00,B001,P1135,Employee,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-25 17:18:00,B002,P1020,Visitor,Lab Entrance,Entry,Denied,Access Restricted,Biometric
+2026-10-25 17:20:00,B003,P1076,Visitor,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-25 17:38:00,B002,P1121,Employee,Parking Gate,Entry,Granted,Authorized Access,RFID
+2026-10-25 19:48:00,B001,P1078,Visitor,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-25 20:50:00,B002,P1004,Visitor,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-25 21:31:00,B003,P1042,Employee,Server Room,Exit,Denied,Access Restricted,Visitor Pass
+2026-10-25 21:46:00,B003,P1161,Visitor,Lab Entrance,Entry,Granted,Authorized Access,RFID
+2026-10-25 22:05:00,B003,P1169,Employee,Main Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-25 22:15:00,B003,P1047,Visitor,Lab Entrance,Entry,Granted,Authorized Access,RFID
+2026-10-25 22:47:00,B002,P1183,Visitor,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-26 00:17:00,B002,P1013,Employee,Server Room,Exit,Granted,Authorized Access,RFID
+2026-10-26 00:18:00,B003,P1070,Visitor,Parking Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-26 00:51:00,B001,P1197,Employee,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-26 01:31:00,B003,P1080,Employee,Main Gate,Exit,Denied,Invalid Credential,RFID
+2026-10-26 02:59:00,B003,P1159,Visitor,Server Room,Exit,Granted,Authorized Access,RFID
+2026-10-26 04:03:00,B001,P1075,Visitor,Lab Entrance,Exit,Granted,Authorized Access,RFID
+2026-10-26 04:16:00,B002,P1187,Visitor,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-26 04:39:00,B001,P1172,Employee,Office Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-26 04:58:00,B002,P1118,Visitor,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-26 05:41:00,B003,P1067,Employee,Main Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-26 05:42:00,B001,P1069,Employee,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-26 05:55:00,B001,P1152,Visitor,Main Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-26 06:08:00,B001,P1022,Visitor,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-26 06:24:00,B003,P1023,Employee,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-26 06:34:00,B001,P1002,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-26 07:02:00,B001,P1148,Visitor,Office Gate,Exit,Granted,Authorized Access,RFID
+2026-10-26 08:55:00,B001,P1173,Visitor,Server Room,Exit,Granted,Authorized Access,RFID
+2026-10-26 09:18:00,B001,P1035,Visitor,Office Gate,Exit,Denied,Invalid Credential,Visitor Pass
+2026-10-26 09:33:00,B003,P1113,Visitor,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-26 11:09:00,B003,P1035,Employee,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-26 12:25:00,B001,P1190,Employee,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-26 12:43:00,B003,P1179,Employee,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-26 12:47:00,B003,P1113,Employee,Office Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-26 13:23:00,B003,P1113,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-26 15:06:00,B003,P1114,Employee,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-26 15:49:00,B001,P1126,Visitor,Parking Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-26 16:00:00,B003,P1155,Employee,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-26 16:18:00,B003,P1138,Employee,Office Gate,Entry,Granted,Authorized Access,RFID
+2026-10-26 17:07:00,B002,P1166,Employee,Office Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-26 18:17:00,B003,P1169,Employee,Main Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-26 18:59:00,B002,P1153,Employee,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-26 19:34:00,B003,P1126,Employee,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-26 19:50:00,B003,P1144,Employee,Office Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-26 20:13:00,B001,P1065,Employee,Lab Entrance,Entry,Granted,Authorized Access,RFID
+2026-10-26 21:43:00,B001,P1103,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-26 23:19:00,B003,P1017,Visitor,Office Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-27 01:32:00,B002,P1183,Employee,Office Gate,Exit,Granted,Authorized Access,RFID
+2026-10-27 02:24:00,B003,P1042,Employee,Office Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-27 03:06:00,B003,P1045,Employee,Parking Gate,Entry,Granted,Authorized Access,RFID
+2026-10-27 04:18:00,B003,P1131,Employee,Main Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-27 04:52:00,B002,P1083,Visitor,Parking Gate,Exit,Denied,Invalid Credential,Biometric
+2026-10-27 04:56:00,B001,P1196,Employee,Main Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-27 05:09:00,B003,P1048,Employee,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-27 05:16:00,B001,P1021,Employee,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-27 05:23:00,B003,P1147,Employee,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-27 05:51:00,B002,P1145,Employee,Lab Entrance,Exit,Granted,Authorized Access,RFID
+2026-10-27 06:15:00,B001,P1030,Employee,Office Gate,Exit,Granted,Authorized Access,RFID
+2026-10-27 07:18:00,B001,P1080,Employee,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-27 07:28:00,B001,P1193,Employee,Parking Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-27 07:50:00,B003,P1184,Employee,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-27 08:56:00,B003,P1112,Visitor,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-27 09:02:00,B001,P1044,Visitor,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-27 09:29:00,B002,P1121,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-27 09:38:00,B002,P1108,Employee,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-27 10:04:00,B002,P1150,Employee,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-27 10:09:00,B002,P1025,Visitor,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-27 10:13:00,B003,P1020,Employee,Office Gate,Exit,Denied,Invalid Credential,Visitor Pass
+2026-10-27 10:21:00,B003,P1099,Employee,Office Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-27 10:21:00,B001,P1015,Employee,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-27 10:40:00,B002,P1177,Visitor,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-27 11:36:00,B002,P1103,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-27 12:49:00,B003,P1200,Employee,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-27 12:57:00,B003,P1131,Visitor,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-27 13:50:00,B002,P1091,Employee,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-27 14:39:00,B001,P1104,Employee,Office Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-27 17:47:00,B001,P1003,Employee,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-27 17:47:00,B002,P1149,Visitor,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-27 17:54:00,B002,P1090,Employee,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-27 20:28:00,B003,P1138,Employee,Main Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-27 21:10:00,B001,P1106,Visitor,Main Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-27 21:29:00,B003,P1044,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-27 23:12:00,B002,P1137,Employee,Main Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-28 00:44:00,B003,P1102,Employee,Lab Entrance,Entry,Granted,Authorized Access,RFID
+2026-10-28 00:51:00,B002,P1066,Visitor,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-28 01:14:00,B002,P1101,Employee,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-28 01:51:00,B003,P1082,Employee,Lab Entrance,Exit,Denied,Expired Visitor Pass,RFID
+2026-10-28 02:06:00,B003,P1022,Employee,Server Room,Exit,Denied,Expired Visitor Pass,Visitor Pass
+2026-10-28 02:29:00,B002,P1185,Employee,Lab Entrance,Exit,Granted,Authorized Access,RFID
+2026-10-28 03:13:00,B001,P1175,Employee,Server Room,Entry,Granted,Authorized Access,RFID
+2026-10-28 03:23:00,B003,P1125,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-28 03:55:00,B003,P1131,Employee,Server Room,Exit,Granted,Authorized Access,Biometric
+2026-10-28 03:57:00,B003,P1140,Employee,Parking Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-28 04:43:00,B002,P1058,Visitor,Parking Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-28 05:13:00,B001,P1021,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-28 05:25:00,B002,P1171,Employee,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-28 07:09:00,B003,P1033,Employee,Parking Gate,Entry,Granted,Authorized Access,RFID
+2026-10-28 07:35:00,B001,P1074,Visitor,Office Gate,Entry,Granted,Authorized Access,RFID
+2026-10-28 07:37:00,B001,P1155,Visitor,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-28 07:48:00,B001,P1094,Employee,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-28 08:16:00,B001,P1087,Employee,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-28 09:06:00,B002,P1023,Visitor,Main Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-28 09:33:00,B001,P1071,Employee,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-28 10:18:00,B001,P1167,Employee,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-28 11:09:00,B003,P1178,Employee,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-28 12:11:00,B001,P1115,Visitor,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-28 12:47:00,B002,P1194,Employee,Office Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-28 12:54:00,B002,P1094,Employee,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-28 13:27:00,B003,P1172,Employee,Parking Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-28 13:30:00,B001,P1127,Employee,Lab Entrance,Entry,Denied,Invalid Credential,Biometric
+2026-10-28 14:08:00,B003,P1000,Employee,Lab Entrance,Entry,Denied,Expired Visitor Pass,Biometric
+2026-10-28 14:33:00,B003,P1171,Visitor,Office Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-28 14:38:00,B003,P1088,Employee,Server Room,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-28 15:21:00,B001,P1048,Visitor,Office Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-28 17:03:00,B002,P1061,Visitor,Main Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-28 17:11:00,B002,P1034,Employee,Server Room,Exit,Granted,Authorized Access,Biometric
+2026-10-28 19:25:00,B001,P1086,Employee,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-28 19:43:00,B003,P1186,Visitor,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-28 22:19:00,B003,P1029,Employee,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-28 22:20:00,B003,P1176,Visitor,Office Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-28 22:30:00,B001,P1091,Visitor,Server Room,Exit,Granted,Authorized Access,Biometric
+2026-10-28 22:46:00,B002,P1022,Employee,Server Room,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-29 00:09:00,B001,P1048,Visitor,Office Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-29 00:18:00,B003,P1110,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-29 00:22:00,B001,P1173,Visitor,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-29 00:27:00,B001,P1060,Visitor,Server Room,Exit,Granted,Authorized Access,RFID
+2026-10-29 01:04:00,B001,P1059,Visitor,Parking Gate,Exit,Granted,Authorized Access,RFID
+2026-10-29 01:51:00,B001,P1132,Visitor,Parking Gate,Entry,Denied,Invalid Credential,Biometric
+2026-10-29 02:19:00,B003,P1030,Employee,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-29 02:40:00,B002,P1082,Visitor,Office Gate,Exit,Denied,Invalid Credential,RFID
+2026-10-29 02:50:00,B001,P1003,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-29 02:58:00,B002,P1069,Visitor,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-29 03:03:00,B002,P1177,Employee,Parking Gate,Entry,Granted,Authorized Access,RFID
+2026-10-29 03:24:00,B001,P1027,Employee,Parking Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-29 03:25:00,B003,P1012,Employee,Office Gate,Entry,Granted,Authorized Access,RFID
+2026-10-29 03:35:00,B001,P1197,Visitor,Parking Gate,Entry,Granted,Authorized Access,RFID
+2026-10-29 03:43:00,B001,P1137,Visitor,Main Gate,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-29 04:01:00,B003,P1168,Visitor,Parking Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-29 04:32:00,B003,P1181,Employee,Main Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-29 04:54:00,B001,P1099,Visitor,Parking Gate,Exit,Denied,Access Restricted,Visitor Pass
+2026-10-29 04:55:00,B003,P1179,Visitor,Office Gate,Entry,Granted,Authorized Access,RFID
+2026-10-29 04:56:00,B001,P1009,Employee,Main Gate,Entry,Granted,Authorized Access,RFID
+2026-10-29 05:55:00,B001,P1085,Employee,Office Gate,Entry,Denied,Access Restricted,Biometric
+2026-10-29 06:09:00,B001,P1177,Employee,Parking Gate,Exit,Denied,Invalid Credential,Biometric
+2026-10-29 06:18:00,B001,P1078,Employee,Server Room,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-29 07:47:00,B003,P1164,Visitor,Server Room,Entry,Granted,Authorized Access,RFID
+2026-10-29 08:04:00,B001,P1073,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Biometric
+2026-10-29 08:12:00,B002,P1005,Visitor,Office Gate,Entry,Denied,Access Restricted,RFID
+2026-10-29 10:22:00,B001,P1060,Employee,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-29 10:42:00,B003,P1001,Visitor,Parking Gate,Entry,Denied,Expired Visitor Pass,Biometric
+2026-10-29 11:10:00,B003,P1143,Employee,Office Gate,Exit,Denied,Expired Visitor Pass,Biometric
+2026-10-29 12:38:00,B003,P1085,Visitor,Main Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-29 13:01:00,B002,P1116,Visitor,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-29 14:19:00,B003,P1167,Visitor,Parking Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-29 16:17:00,B001,P1080,Visitor,Office Gate,Exit,Granted,Authorized Access,RFID
+2026-10-29 16:27:00,B003,P1050,Employee,Parking Gate,Exit,Denied,Invalid Credential,RFID
+2026-10-29 17:19:00,B001,P1071,Employee,Office Gate,Entry,Denied,Invalid Credential,Biometric
+2026-10-29 19:29:00,B003,P1110,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Biometric
+2026-10-29 19:40:00,B002,P1012,Employee,Lab Entrance,Entry,Denied,Access Restricted,Biometric
+2026-10-29 19:46:00,B002,P1096,Visitor,Office Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-29 20:07:00,B002,P1002,Employee,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-29 22:13:00,B002,P1166,Visitor,Office Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-29 22:37:00,B001,P1026,Employee,Server Room,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-30 00:19:00,B003,P1017,Employee,Main Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-30 00:24:00,B003,P1193,Employee,Office Gate,Exit,Granted,Authorized Access,RFID
+2026-10-30 00:43:00,B001,P1087,Visitor,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-30 00:48:00,B001,P1025,Employee,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-30 01:47:00,B001,P1081,Employee,Server Room,Entry,Granted,Authorized Access,Biometric
+2026-10-30 02:25:00,B003,P1188,Employee,Main Gate,Exit,Granted,Authorized Access,RFID
+2026-10-30 03:03:00,B001,P1102,Employee,Server Room,Entry,Granted,Authorized Access,RFID
+2026-10-30 04:35:00,B003,P1040,Visitor,Office Gate,Entry,Granted,Authorized Access,RFID
+2026-10-30 06:09:00,B002,P1137,Visitor,Office Gate,Entry,Granted,Authorized Access,RFID
+2026-10-30 06:46:00,B003,P1086,Visitor,Lab Entrance,Exit,Denied,Invalid Credential,RFID
+2026-10-30 07:47:00,B002,P1010,Employee,Lab Entrance,Exit,Denied,Invalid Credential,Biometric
+2026-10-30 08:08:00,B003,P1189,Employee,Parking Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-30 08:10:00,B001,P1059,Employee,Server Room,Entry,Granted,Authorized Access,RFID
+2026-10-30 08:41:00,B002,P1115,Visitor,Server Room,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-30 08:47:00,B001,P1080,Employee,Parking Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-30 09:35:00,B001,P1061,Visitor,Lab Entrance,Exit,Granted,Authorized Access,RFID
+2026-10-30 09:35:00,B001,P1012,Visitor,Office Gate,Exit,Denied,Expired Visitor Pass,RFID
+2026-10-30 10:48:00,B002,P1043,Employee,Main Gate,Entry,Granted,Authorized Access,Biometric
+2026-10-30 12:25:00,B001,P1092,Employee,Main Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-30 12:34:00,B002,P1119,Visitor,Server Room,Exit,Granted,Authorized Access,Visitor Pass
+2026-10-30 13:04:00,B003,P1188,Employee,Parking Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-30 13:12:00,B003,P1164,Employee,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-30 13:29:00,B001,P1132,Visitor,Office Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-30 13:47:00,B003,P1194,Employee,Server Room,Exit,Granted,Authorized Access,Biometric
+2026-10-30 13:50:00,B003,P1016,Visitor,Lab Entrance,Exit,Granted,Authorized Access,RFID
+2026-10-30 16:25:00,B003,P1082,Employee,Parking Gate,Entry,Denied,Expired Visitor Pass,RFID
+2026-10-30 18:37:00,B003,P1067,Visitor,Server Room,Entry,Granted,Authorized Access,RFID
+2026-10-30 19:11:00,B002,P1101,Employee,Main Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-30 19:52:00,B002,P1009,Visitor,Server Room,Exit,Granted,Authorized Access,Biometric
+2026-10-30 19:59:00,B003,P1194,Employee,Office Gate,Exit,Granted,Authorized Access,Biometric
+2026-10-30 20:52:00,B001,P1019,Visitor,Parking Gate,Exit,Denied,Access Restricted,Biometric
+2026-10-30 22:37:00,B001,P1116,Visitor,Office Gate,Entry,Granted,Authorized Access,Visitor Pass
+2026-10-30 23:18:00,B001,P1026,Employee,Main Gate,Exit,Granted,Authorized Access,Biometric

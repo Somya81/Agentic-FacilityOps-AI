@@ -1,0 +1,4 @@
+building_id,total_energy_kwh,total_energy_cost,maintenance_events,maintenance_cost_inr,total_operational_cost_inr,potential_energy_savings,potential_maintenance_savings,total_potential_savings,estimated_annual_savings
+B001,15769.13,126153.04,4,10000.0,136153.03999999998,12615.304,800.0,13415.304,160983.648
+B002,11500.86,92006.88,5,12500.0,104506.88,9200.688,1000.0,10200.688,122408.256
+B003,9498.4,75987.2,1,2500.0,78487.2,7598.72,200.0,7798.72,93584.64

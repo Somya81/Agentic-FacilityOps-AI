@@ -1,0 +1,143 @@
+timestamp,building_id,person_id,person_type,access_point,direction,access_status,reason,authentication_method,security_flag,alert_type
+2026-10-01 00:06:00,B002,P1193,Employee,Server Room,Exit,Denied,Expired Visitor Pass,Visitor Pass,Suspicious,Denied Access
+2026-10-01 06:09:00,B003,P1082,Visitor,Lab Entrance,Entry,Granted,Authorized Access,RFID,High Alert,Repeated Denied Access
+2026-10-01 16:23:00,B001,P1157,Visitor,Lab Entrance,Entry,Denied,Expired Visitor Pass,RFID,Suspicious,Denied Access
+2026-10-01 23:46:00,B001,P1088,Visitor,Server Room,Entry,Denied,Expired Visitor Pass,Visitor Pass,Suspicious,Denied Access
+2026-10-02 03:12:00,B003,P1177,Employee,Lab Entrance,Entry,Denied,Expired Visitor Pass,Biometric,Suspicious,Denied Access
+2026-10-02 15:41:00,B001,P1154,Visitor,Lab Entrance,Exit,Denied,Access Restricted,RFID,Suspicious,Denied Access
+2026-10-03 06:22:00,B002,P1043,Visitor,Parking Gate,Exit,Denied,Expired Visitor Pass,RFID,Suspicious,Denied Access
+2026-10-03 11:24:00,B001,P1050,Visitor,Parking Gate,Exit,Denied,Invalid Credential,Visitor Pass,Suspicious,Denied Access
+2026-10-04 02:02:00,B001,P1187,Visitor,Server Room,Entry,Granted,Authorized Access,RFID,High Alert,Repeated Denied Access
+2026-10-04 13:43:00,B001,P1080,Visitor,Parking Gate,Entry,Granted,Authorized Access,Biometric,High Alert,Repeated Denied Access
+2026-10-04 17:56:00,B003,P1161,Employee,Office Gate,Entry,Denied,Access Restricted,Visitor Pass,Suspicious,Denied Access
+2026-10-04 20:01:00,B003,P1077,Employee,Parking Gate,Exit,Denied,Access Restricted,Visitor Pass,Suspicious,Denied Access
+2026-10-05 08:09:00,B001,P1175,Employee,Office Gate,Exit,Denied,Invalid Credential,Biometric,Suspicious,Denied Access
+2026-10-05 15:57:00,B002,P1129,Employee,Parking Gate,Entry,Denied,Invalid Credential,RFID,Suspicious,Denied Access
+2026-10-05 23:27:00,B003,P1143,Employee,Office Gate,Entry,Granted,Authorized Access,Visitor Pass,High Alert,Repeated Denied Access
+2026-10-06 20:04:00,B002,P1100,Employee,Parking Gate,Exit,Denied,Expired Visitor Pass,Visitor Pass,Suspicious,Denied Access
+2026-10-06 22:42:00,B001,P1167,Visitor,Lab Entrance,Exit,Denied,Expired Visitor Pass,Biometric,Suspicious,Denied Access
+2026-10-07 00:54:00,B003,P1143,Employee,Parking Gate,Exit,Denied,Expired Visitor Pass,Visitor Pass,High Alert,Repeated Denied Access
+2026-10-07 06:55:00,B003,P1080,Visitor,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass,High Alert,Repeated Denied Access
+2026-10-07 14:12:00,B002,P1058,Employee,Server Room,Exit,Denied,Expired Visitor Pass,RFID,Suspicious,Denied Access
+2026-10-07 14:16:00,B003,P1008,Visitor,Lab Entrance,Exit,Denied,Access Restricted,Biometric,Suspicious,Denied Access
+2026-10-07 18:00:00,B002,P1066,Employee,Office Gate,Exit,Denied,Expired Visitor Pass,Visitor Pass,Suspicious,Denied Access
+2026-10-07 19:22:00,B003,P1100,Visitor,Parking Gate,Entry,Denied,Access Restricted,RFID,Suspicious,Denied Access
+2026-10-07 20:46:00,B001,P1044,Employee,Lab Entrance,Exit,Denied,Access Restricted,Visitor Pass,Suspicious,Denied Access
+2026-10-07 23:56:00,B003,P1045,Employee,Lab Entrance,Exit,Denied,Invalid Credential,RFID,Suspicious,Denied Access
+2026-10-08 00:30:00,B002,P1113,Visitor,Server Room,Entry,Denied,Expired Visitor Pass,RFID,Suspicious,Denied Access
+2026-10-08 04:02:00,B003,P1143,Visitor,Lab Entrance,Exit,Granted,Authorized Access,RFID,High Alert,Repeated Denied Access
+2026-10-08 07:48:00,B003,P1145,Employee,Office Gate,Exit,Denied,Access Restricted,RFID,Suspicious,Denied Access
+2026-10-08 18:33:00,B003,P1027,Visitor,Server Room,Entry,Denied,Access Restricted,Visitor Pass,Suspicious,Denied Access
+2026-10-08 23:14:00,B003,P1009,Visitor,Lab Entrance,Entry,Denied,Expired Visitor Pass,RFID,Suspicious,Denied Access
+2026-10-09 00:54:00,B001,P1143,Visitor,Lab Entrance,Exit,Granted,Authorized Access,Biometric,High Alert,Repeated Denied Access
+2026-10-09 03:07:00,B001,P1164,Employee,Office Gate,Exit,Denied,Access Restricted,RFID,Suspicious,Denied Access
+2026-10-09 15:23:00,B001,P1082,Visitor,Parking Gate,Exit,Granted,Authorized Access,Biometric,High Alert,Repeated Denied Access
+2026-10-09 22:28:00,B003,P1011,Employee,Main Gate,Entry,Denied,Expired Visitor Pass,Biometric,Suspicious,Denied Access
+2026-10-10 10:16:00,B002,P1033,Employee,Office Gate,Entry,Denied,Invalid Credential,Visitor Pass,Suspicious,Denied Access
+2026-10-10 12:55:00,B002,P1137,Visitor,Server Room,Exit,Denied,Invalid Credential,RFID,Suspicious,Denied Access
+2026-10-10 18:36:00,B003,P1047,Employee,Server Room,Entry,Denied,Access Restricted,Visitor Pass,Suspicious,Denied Access
+2026-10-10 21:52:00,B003,P1149,Employee,Office Gate,Exit,Denied,Expired Visitor Pass,Biometric,Suspicious,Denied Access
+2026-10-11 02:55:00,B001,P1187,Employee,Parking Gate,Exit,Denied,Expired Visitor Pass,RFID,High Alert,Repeated Denied Access
+2026-10-11 06:43:00,B001,P1121,Employee,Parking Gate,Exit,Denied,Access Restricted,Biometric,Suspicious,Denied Access
+2026-10-11 07:38:00,B001,P1144,Employee,Lab Entrance,Exit,Denied,Access Restricted,Visitor Pass,Suspicious,Denied Access
+2026-10-11 11:20:00,B002,P1080,Visitor,Main Gate,Entry,Denied,Invalid Credential,Biometric,High Alert,Repeated Denied Access
+2026-10-11 14:57:00,B003,P1165,Visitor,Parking Gate,Entry,Denied,Invalid Credential,Biometric,Suspicious,Denied Access
+2026-10-11 16:32:00,B001,P1156,Visitor,Office Gate,Entry,Denied,Expired Visitor Pass,RFID,Suspicious,Denied Access
+2026-10-12 03:51:00,B003,P1136,Visitor,Main Gate,Exit,Denied,Expired Visitor Pass,Visitor Pass,Suspicious,Denied Access
+2026-10-12 07:42:00,B003,P1147,Employee,Parking Gate,Exit,Denied,Access Restricted,Visitor Pass,Suspicious,Denied Access
+2026-10-12 14:24:00,B003,P1023,Visitor,Office Gate,Exit,Denied,Invalid Credential,RFID,Suspicious,Denied Access
+2026-10-12 22:07:00,B003,P1176,Employee,Lab Entrance,Exit,Denied,Invalid Credential,Visitor Pass,Suspicious,Denied Access
+2026-10-13 00:55:00,B003,P1160,Employee,Lab Entrance,Entry,Denied,Expired Visitor Pass,Biometric,Suspicious,Denied Access
+2026-10-13 03:29:00,B001,P1176,Employee,Parking Gate,Entry,Denied,Invalid Credential,Visitor Pass,Suspicious,Denied Access
+2026-10-13 08:08:00,B001,P1057,Visitor,Office Gate,Entry,Denied,Access Restricted,RFID,Suspicious,Denied Access
+2026-10-13 11:03:00,B001,P1157,Employee,Office Gate,Entry,Denied,Access Restricted,RFID,Suspicious,Denied Access
+2026-10-13 16:39:00,B002,P1046,Visitor,Office Gate,Exit,Denied,Expired Visitor Pass,Biometric,Suspicious,Denied Access
+2026-10-14 03:05:00,B001,P1124,Employee,Office Gate,Entry,Denied,Access Restricted,Visitor Pass,Suspicious,Denied Access
+2026-10-14 11:10:00,B003,P1199,Visitor,Main Gate,Exit,Denied,Access Restricted,Biometric,Suspicious,Denied Access
+2026-10-14 16:51:00,B001,P1072,Visitor,Server Room,Exit,Denied,Access Restricted,RFID,Suspicious,Denied Access
+2026-10-14 16:59:00,B001,P1024,Visitor,Lab Entrance,Entry,Denied,Access Restricted,RFID,Suspicious,Denied Access
+2026-10-14 17:43:00,B001,P1166,Employee,Server Room,Exit,Denied,Access Restricted,Biometric,Suspicious,Denied Access
+2026-10-14 22:54:00,B001,P1195,Visitor,Office Gate,Entry,Denied,Access Restricted,Biometric,Suspicious,Denied Access
+2026-10-14 23:41:00,B003,P1029,Employee,Lab Entrance,Entry,Denied,Invalid Credential,Visitor Pass,Suspicious,Denied Access
+2026-10-15 00:10:00,B003,P1087,Visitor,Parking Gate,Exit,Denied,Expired Visitor Pass,RFID,Suspicious,Denied Access
+2026-10-15 06:10:00,B001,P1175,Employee,Main Gate,Entry,Denied,Invalid Credential,Biometric,Suspicious,Denied Access
+2026-10-15 08:36:00,B003,P1071,Employee,Office Gate,Exit,Denied,Invalid Credential,Biometric,Suspicious,Denied Access
+2026-10-15 18:43:00,B001,P1118,Visitor,Lab Entrance,Entry,Denied,Expired Visitor Pass,Biometric,Suspicious,Denied Access
+2026-10-15 23:40:00,B002,P1070,Visitor,Office Gate,Entry,Denied,Invalid Credential,RFID,Suspicious,Denied Access
+2026-10-16 00:03:00,B002,P1153,Employee,Lab Entrance,Exit,Denied,Expired Visitor Pass,Visitor Pass,Suspicious,Denied Access
+2026-10-16 02:30:00,B002,P1143,Visitor,Server Room,Entry,Granted,Authorized Access,Visitor Pass,High Alert,Repeated Denied Access
+2026-10-16 03:25:00,B001,P1154,Visitor,Main Gate,Exit,Denied,Expired Visitor Pass,Visitor Pass,Suspicious,Denied Access
+2026-10-16 23:35:00,B002,P1035,Employee,Office Gate,Exit,Denied,Invalid Credential,RFID,Suspicious,Denied Access
+2026-10-17 01:18:00,B001,P1089,Visitor,Server Room,Entry,Denied,Expired Visitor Pass,Visitor Pass,Suspicious,Denied Access
+2026-10-17 03:54:00,B003,P1126,Visitor,Parking Gate,Exit,Denied,Invalid Credential,Visitor Pass,Suspicious,Denied Access
+2026-10-17 11:38:00,B002,P1122,Employee,Office Gate,Exit,Denied,Access Restricted,Visitor Pass,Suspicious,Denied Access
+2026-10-17 12:20:00,B001,P1065,Employee,Parking Gate,Exit,Denied,Expired Visitor Pass,Biometric,Suspicious,Denied Access
+2026-10-17 14:17:00,B001,P1104,Employee,Server Room,Entry,Denied,Access Restricted,Visitor Pass,Suspicious,Denied Access
+2026-10-17 17:20:00,B003,P1133,Employee,Main Gate,Exit,Denied,Expired Visitor Pass,Visitor Pass,Suspicious,Denied Access
+2026-10-17 18:20:00,B002,P1125,Visitor,Parking Gate,Entry,Denied,Expired Visitor Pass,Visitor Pass,Suspicious,Denied Access
+2026-10-17 21:11:00,B001,P1080,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Visitor Pass,High Alert,Repeated Denied Access
+2026-10-18 00:45:00,B003,P1163,Visitor,Server Room,Entry,Denied,Expired Visitor Pass,Biometric,Suspicious,Denied Access
+2026-10-18 05:56:00,B002,P1187,Employee,Lab Entrance,Exit,Granted,Authorized Access,Biometric,High Alert,Repeated Denied Access
+2026-10-18 07:28:00,B003,P1010,Visitor,Lab Entrance,Entry,Denied,Expired Visitor Pass,Visitor Pass,Suspicious,Denied Access
+2026-10-18 09:06:00,B001,P1095,Visitor,Office Gate,Entry,Denied,Expired Visitor Pass,Biometric,Suspicious,Denied Access
+2026-10-18 11:01:00,B002,P1142,Visitor,Server Room,Exit,Denied,Invalid Credential,Biometric,Suspicious,Denied Access
+2026-10-18 12:12:00,B001,P1187,Visitor,Office Gate,Exit,Denied,Expired Visitor Pass,Visitor Pass,High Alert,Repeated Denied Access
+2026-10-18 21:31:00,B001,P1152,Visitor,Office Gate,Exit,Denied,Expired Visitor Pass,RFID,Suspicious,Denied Access
+2026-10-19 08:36:00,B002,P1187,Visitor,Lab Entrance,Entry,Granted,Authorized Access,RFID,High Alert,Repeated Denied Access
+2026-10-19 09:45:00,B001,P1164,Visitor,Server Room,Exit,Denied,Invalid Credential,Visitor Pass,Suspicious,Denied Access
+2026-10-19 09:53:00,B002,P1139,Visitor,Office Gate,Exit,Denied,Access Restricted,RFID,Suspicious,Denied Access
+2026-10-19 15:02:00,B002,P1140,Visitor,Server Room,Entry,Denied,Access Restricted,RFID,Suspicious,Denied Access
+2026-10-19 19:59:00,B002,P1080,Visitor,Lab Entrance,Exit,Denied,Expired Visitor Pass,Visitor Pass,High Alert,Repeated Denied Access
+2026-10-20 04:57:00,B001,P1168,Employee,Office Gate,Exit,Denied,Expired Visitor Pass,RFID,Suspicious,Denied Access
+2026-10-20 12:50:00,B001,P1057,Employee,Main Gate,Entry,Denied,Access Restricted,Biometric,Suspicious,Denied Access
+2026-10-20 15:43:00,B001,P1143,Employee,Server Room,Entry,Granted,Authorized Access,Visitor Pass,High Alert,Repeated Denied Access
+2026-10-21 01:48:00,B001,P1143,Employee,Server Room,Entry,Denied,Access Restricted,Biometric,High Alert,Repeated Denied Access
+2026-10-21 04:34:00,B001,P1013,Employee,Office Gate,Exit,Denied,Expired Visitor Pass,Visitor Pass,Suspicious,Denied Access
+2026-10-21 06:10:00,B003,P1074,Employee,Server Room,Exit,Denied,Access Restricted,Visitor Pass,Suspicious,Denied Access
+2026-10-21 15:18:00,B002,P1133,Employee,Office Gate,Exit,Denied,Invalid Credential,RFID,Suspicious,Denied Access
+2026-10-21 16:38:00,B003,P1162,Visitor,Server Room,Entry,Denied,Expired Visitor Pass,Visitor Pass,Suspicious,Denied Access
+2026-10-22 05:45:00,B003,P1169,Visitor,Parking Gate,Exit,Denied,Access Restricted,Visitor Pass,Suspicious,Denied Access
+2026-10-22 16:30:00,B003,P1143,Employee,Lab Entrance,Exit,Granted,Authorized Access,Biometric,High Alert,Repeated Denied Access
+2026-10-22 17:30:00,B002,P1166,Employee,Server Room,Exit,Denied,Invalid Credential,Visitor Pass,Suspicious,Denied Access
+2026-10-22 23:51:00,B003,P1187,Visitor,Main Gate,Exit,Denied,Access Restricted,Visitor Pass,High Alert,Repeated Denied Access
+2026-10-23 02:28:00,B002,P1028,Visitor,Lab Entrance,Entry,Denied,Expired Visitor Pass,Visitor Pass,Suspicious,Denied Access
+2026-10-23 08:14:00,B002,P1160,Employee,Main Gate,Entry,Denied,Access Restricted,Biometric,Suspicious,Denied Access
+2026-10-23 09:56:00,B001,P1119,Employee,Parking Gate,Exit,Denied,Invalid Credential,RFID,Suspicious,Denied Access
+2026-10-23 16:22:00,B003,P1014,Visitor,Lab Entrance,Entry,Denied,Invalid Credential,Biometric,Suspicious,Denied Access
+2026-10-24 02:08:00,B002,P1019,Employee,Server Room,Exit,Denied,Expired Visitor Pass,RFID,Suspicious,Denied Access
+2026-10-24 09:16:00,B001,P1080,Employee,Office Gate,Entry,Granted,Authorized Access,Visitor Pass,High Alert,Repeated Denied Access
+2026-10-24 21:43:00,B001,P1080,Visitor,Lab Entrance,Entry,Granted,Authorized Access,Visitor Pass,High Alert,Repeated Denied Access
+2026-10-25 00:24:00,B002,P1117,Visitor,Parking Gate,Exit,Denied,Expired Visitor Pass,Visitor Pass,Suspicious,Denied Access
+2026-10-25 13:11:00,B001,P1063,Employee,Server Room,Entry,Denied,Invalid Credential,Visitor Pass,Suspicious,Denied Access
+2026-10-25 14:03:00,B001,P1150,Visitor,Office Gate,Entry,Denied,Invalid Credential,RFID,Suspicious,Denied Access
+2026-10-25 16:08:00,B002,P1056,Visitor,Office Gate,Entry,Denied,Access Restricted,RFID,Suspicious,Denied Access
+2026-10-25 17:18:00,B002,P1020,Visitor,Lab Entrance,Entry,Denied,Access Restricted,Biometric,Suspicious,Denied Access
+2026-10-25 21:31:00,B003,P1042,Employee,Server Room,Exit,Denied,Access Restricted,Visitor Pass,Suspicious,Denied Access
+2026-10-26 01:31:00,B003,P1080,Employee,Main Gate,Exit,Denied,Invalid Credential,RFID,High Alert,Repeated Denied Access
+2026-10-26 04:16:00,B002,P1187,Visitor,Parking Gate,Entry,Granted,Authorized Access,Visitor Pass,High Alert,Repeated Denied Access
+2026-10-26 09:18:00,B001,P1035,Visitor,Office Gate,Exit,Denied,Invalid Credential,Visitor Pass,Suspicious,Denied Access
+2026-10-27 04:52:00,B002,P1083,Visitor,Parking Gate,Exit,Denied,Invalid Credential,Biometric,Suspicious,Denied Access
+2026-10-27 07:18:00,B001,P1080,Employee,Parking Gate,Exit,Granted,Authorized Access,Visitor Pass,High Alert,Repeated Denied Access
+2026-10-27 10:13:00,B003,P1020,Employee,Office Gate,Exit,Denied,Invalid Credential,Visitor Pass,Suspicious,Denied Access
+2026-10-28 01:51:00,B003,P1082,Employee,Lab Entrance,Exit,Denied,Expired Visitor Pass,RFID,High Alert,Repeated Denied Access
+2026-10-28 02:06:00,B003,P1022,Employee,Server Room,Exit,Denied,Expired Visitor Pass,Visitor Pass,Suspicious,Denied Access
+2026-10-28 13:30:00,B001,P1127,Employee,Lab Entrance,Entry,Denied,Invalid Credential,Biometric,Suspicious,Denied Access
+2026-10-28 14:08:00,B003,P1000,Employee,Lab Entrance,Entry,Denied,Expired Visitor Pass,Biometric,Suspicious,Denied Access
+2026-10-29 01:51:00,B001,P1132,Visitor,Parking Gate,Entry,Denied,Invalid Credential,Biometric,Suspicious,Denied Access
+2026-10-29 02:40:00,B002,P1082,Visitor,Office Gate,Exit,Denied,Invalid Credential,RFID,High Alert,Repeated Denied Access
+2026-10-29 04:54:00,B001,P1099,Visitor,Parking Gate,Exit,Denied,Access Restricted,Visitor Pass,Suspicious,Denied Access
+2026-10-29 05:55:00,B001,P1085,Employee,Office Gate,Entry,Denied,Access Restricted,Biometric,Suspicious,Denied Access
+2026-10-29 06:09:00,B001,P1177,Employee,Parking Gate,Exit,Denied,Invalid Credential,Biometric,Suspicious,Denied Access
+2026-10-29 08:12:00,B002,P1005,Visitor,Office Gate,Entry,Denied,Access Restricted,RFID,Suspicious,Denied Access
+2026-10-29 10:42:00,B003,P1001,Visitor,Parking Gate,Entry,Denied,Expired Visitor Pass,Biometric,Suspicious,Denied Access
+2026-10-29 11:10:00,B003,P1143,Employee,Office Gate,Exit,Denied,Expired Visitor Pass,Biometric,High Alert,Repeated Denied Access
+2026-10-29 16:17:00,B001,P1080,Visitor,Office Gate,Exit,Granted,Authorized Access,RFID,High Alert,Repeated Denied Access
+2026-10-29 16:27:00,B003,P1050,Employee,Parking Gate,Exit,Denied,Invalid Credential,RFID,Suspicious,Denied Access
+2026-10-29 17:19:00,B001,P1071,Employee,Office Gate,Entry,Denied,Invalid Credential,Biometric,Suspicious,Denied Access
+2026-10-29 19:40:00,B002,P1012,Employee,Lab Entrance,Entry,Denied,Access Restricted,Biometric,Suspicious,Denied Access
+2026-10-30 06:46:00,B003,P1086,Visitor,Lab Entrance,Exit,Denied,Invalid Credential,RFID,Suspicious,Denied Access
+2026-10-30 07:47:00,B002,P1010,Employee,Lab Entrance,Exit,Denied,Invalid Credential,Biometric,Suspicious,Denied Access
+2026-10-30 08:47:00,B001,P1080,Employee,Parking Gate,Exit,Granted,Authorized Access,Biometric,High Alert,Repeated Denied Access
+2026-10-30 09:35:00,B001,P1012,Visitor,Office Gate,Exit,Denied,Expired Visitor Pass,RFID,Suspicious,Denied Access
+2026-10-30 16:25:00,B003,P1082,Employee,Parking Gate,Entry,Denied,Expired Visitor Pass,RFID,High Alert,Repeated Denied Access
+2026-10-30 20:52:00,B001,P1019,Visitor,Parking Gate,Exit,Denied,Access Restricted,Biometric,Suspicious,Denied Access

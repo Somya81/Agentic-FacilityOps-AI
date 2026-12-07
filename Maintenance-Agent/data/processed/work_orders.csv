@@ -1,0 +1,2 @@
+work_order_id,building_id,asset_id,asset_type,failure_probability,risk_level,maintenance_priority,description,created_at,status
+WO-0001,B001,WATER_PUMP-103,Water_Pump,0.25,Low,Medium,Inspect asset and monitor sensor readings,2026-11-21 19:03:11,Pending

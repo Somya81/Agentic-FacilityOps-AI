@@ -1,0 +1,4 @@
+building_id,total_energy_kwh,total_energy_cost,maintenance_events,maintenance_cost_inr,total_operational_cost_inr
+B001,15769.13,126153.04,4,10000.0,136153.03999999998
+B002,11500.86,92006.88,5,12500.0,104506.88
+B003,9498.4,75987.2,1,2500.0,78487.2

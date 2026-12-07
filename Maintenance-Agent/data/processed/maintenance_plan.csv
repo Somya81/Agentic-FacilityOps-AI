@@ -1,0 +1,16 @@
+building_id,asset_id,asset_type,health_score,failure_probability,risk_level,maintenance_priority,recommended_action
+B001,WATER_PUMP-103,Water_Pump,75.0,0.25,Low,Medium,Inspect asset and monitor sensor readings
+B002,GENERATOR-205,Generator,92.0,0.08,Low,Low,Continue routine monitoring
+B003,WATER_PUMP-303,Water_Pump,96.5,0.035,Low,Low,Continue routine monitoring
+B002,WATER_PUMP-203,Water_Pump,97.0,0.03,Low,Low,Continue routine monitoring
+B003,GENERATOR-305,Generator,99.0,0.01,Low,Low,Continue routine monitoring
+B002,HVAC-201,HVAC,99.0,0.01,Low,Low,Continue routine monitoring
+B002,WATER_PUMP-204,Water_Pump,100.0,0.0,Low,Low,Continue routine monitoring
+B001,GENERATOR-105,Generator,100.0,0.0,Low,Low,Continue routine monitoring
+B002,HVAC-202,HVAC,100.0,0.0,Low,Low,Continue routine monitoring
+B003,HVAC-301,HVAC,100.0,0.0,Low,Low,Continue routine monitoring
+B001,WATER_PUMP-104,Water_Pump,100.0,0.0,Low,Low,Continue routine monitoring
+B003,WATER_PUMP-304,Water_Pump,100.0,0.0,Low,Low,Continue routine monitoring
+B001,HVAC-102,HVAC,100.0,0.0,Low,Low,Continue routine monitoring
+B003,HVAC-302,HVAC,100.0,0.0,Low,Low,Continue routine monitoring
+B001,HVAC-101,HVAC,100.0,0.0,Low,Low,Continue routine monitoring
